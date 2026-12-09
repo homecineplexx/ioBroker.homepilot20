@@ -22,7 +22,7 @@ If you like my work, please consider a personal donation
 
 ## Changelog
 ### **WORK IN PROGRESS**
-* (homecineplexx)  js-controller >= 6.0.11 and admin >= 7.6.17 required now
+* (homecineplexx)  js-controller >= 6.0.11 and admin >= 7.6.20 required now
 * (homecineplexx)  updated dependencies and fixed repository checker findings
 
 ### 0.0.77      (09.12.2026)

@@ -57,7 +57,7 @@
             },
             "0.0.72": {
                 "en": "added new device 14771002 Tür- und Fensterkontakt smart",
-                "de": "added new device 14771002 Tür- und Fensterkontakt smart",
+                "de": "Neues Gerät 14771002 Tür- und Fensterkontakt smart hinzugefügt",
                 "ru": "добавлено новое устройство 14771002 Tür- und Fensterkontakt smart",
                 "pt": "adicionado novo dispositivo 14771002 Tür- und Fensterkontakt smart",
                 "nl": "nieuw apparaat toegevoegd 14771002 Tür- und Fensterkontakt smart",
@@ -158,7 +158,7 @@
         "tier": 2,
         "globalDependencies": [
             {
-                "admin": ">=7.6.17"
+                "admin": ">=7.6.20"
             }
         ]
     },
