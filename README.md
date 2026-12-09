@@ -21,6 +21,10 @@ If you like my work, please consider a personal donation
 
 
 ## Changelog
+### **WORK IN PROGRESS**
+* (homecineplexx)  js-controller >= 6.0.11 and admin >= 7.6.17 required now
+* (homecineplexx)  updated dependencies and fixed repository checker findings
+
 ### 0.0.77      (09.12.2026)
 * (homecineplexx)  fixed: password is now really stored encrypted (encryptedNative was at the wrong place in 0.0.76) - an existing password is migrated automatically on first start
 * (homecineplexx)  updated dev dependencies, removed gulp
