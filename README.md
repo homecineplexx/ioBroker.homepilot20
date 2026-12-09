@@ -21,7 +21,7 @@ If you like my work, please consider a personal donation
 
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 0.0.76      (09.12.2026)
 * (homecineplexx)  Adapter requires node.js >= 22.19.0 now
 * (homecineplexx)  replaced deprecated request and crypto-js by Node.js fetch and node:crypto
 * (homecineplexx)  password is now stored encrypted - an existing password is migrated automatically on first start (otherwise please enter it again in the instance settings)

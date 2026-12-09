@@ -1,8 +1,20 @@
 {
     "common": {
         "name": "homepilot20",
-        "version": "0.0.75",
+        "version": "0.0.76",
 		"news": {
+			"0.0.76":{
+                "en": "requires Node.js >= 22.19.0, replaced request and crypto-js, password is stored encrypted (migrated automatically), new connection states, automatic re-login, added device 99999975 Philips Hue RGB Lightbar and additional attributes for 27601565",
+                "de": "Benötigt Node.js >= 22.19.0, request und crypto-js ersetzt, Passwort wird verschlüsselt gespeichert (automatische Migration), neue Verbindungs-Datenpunkte, automatischer Re-Login, neues Gerät 99999975 Philips Hue RGB Lightbar und zusätzliche Attribute für 27601565",
+                "ru": "требуется Node.js >= 22.19.0, заменены request и crypto-js, пароль хранится в зашифрованном виде (автоматическая миграция), новые состояния подключения, автоматический повторный вход, добавлено устройство 99999975 Philips Hue RGB Lightbar и дополнительные атрибуты для 27601565",
+                "pt": "requer Node.js >= 22.19.0, request e crypto-js substituídos, a senha é armazenada criptografada (migrada automaticamente), novos estados de conexão, novo login automático, adicionado o dispositivo 99999975 Philips Hue RGB Lightbar e atributos adicionais para 27601565",
+                "nl": "vereist Node.js >= 22.19.0, request en crypto-js vervangen, wachtwoord wordt versleuteld opgeslagen (automatisch gemigreerd), nieuwe verbindingsstatussen, automatisch opnieuw inloggen, apparaat 99999975 Philips Hue RGB Lightbar en extra attributen voor 27601565 toegevoegd",
+                "fr": "nécessite Node.js >= 22.19.0, request et crypto-js remplacés, le mot de passe est stocké chiffré (migration automatique), nouveaux états de connexion, reconnexion automatique, ajout de l'appareil 99999975 Philips Hue RGB Lightbar et d'attributs supplémentaires pour 27601565",
+                "it": "richiede Node.js >= 22.19.0, sostituiti request e crypto-js, la password viene salvata crittografata (migrazione automatica), nuovi stati di connessione, nuovo login automatico, aggiunto il dispositivo 99999975 Philips Hue RGB Lightbar e attributi aggiuntivi per 27601565",
+                "es": "requiere Node.js >= 22.19.0, se reemplazaron request y crypto-js, la contraseña se guarda cifrada (migración automática), nuevos estados de conexión, reinicio de sesión automático, añadido el dispositivo 99999975 Philips Hue RGB Lightbar y atributos adicionales para 27601565",
+                "pl": "wymaga Node.js >= 22.19.0, zastąpiono request i crypto-js, hasło jest przechowywane w postaci zaszyfrowanej (automatyczna migracja), nowe stany połączenia, automatyczne ponowne logowanie, dodano urządzenie 99999975 Philips Hue RGB Lightbar i dodatkowe atrybuty dla 27601565",
+                "zh-cn": "需要 Node.js >= 22.19.0，替换了 request 和 crypto-js，密码现已加密存储（自动迁移），新增连接状态，自动重新登录，新增设备 99999975 Philips Hue RGB Lightbar 以及 27601565 的附加属性"
+            },
 			"0.0.75":{
                 "en": "added new device 10502001 HomePilot Zeitschaltuhr premium smart",
                 "de": "Neues Gerät 10502001 HomePilot Zeitschaltuhr premium smart",
