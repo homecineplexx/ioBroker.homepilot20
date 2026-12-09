@@ -307,7 +307,7 @@ If you like my work, please consider a personal donation
 ## License
 MIT License
 
-Copyright (c) 2024 Christian Koller-Kink <chris.homecineplexx@gmail.com>
+Copyright (c) 2024-2026 Christian Koller-Kink <chris.homecineplexx@gmail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

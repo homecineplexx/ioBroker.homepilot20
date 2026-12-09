@@ -2658,7 +2658,7 @@ function writeSceneStates(result, type) {
 }
 
 function delay(ms) {
-	return new Promise(resolve => setTimeout(resolve, ms));
+	return new Promise(resolve => adapter.setTimeout(resolve, ms));
   }
 
 const MAX_CONCURRENT = 2;
