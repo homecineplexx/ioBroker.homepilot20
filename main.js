@@ -40,18 +40,37 @@ var callMainInterval = null;
 var connectionStatus = new Map();
 
 const REQUEST_TIMEOUT = 10000;
+const AUTH_RETRY_DELAY = 60000;	// wait at least 60s after a failed login before trying again
+var lastAuthenticationFailure = 0;
 
 const requestPromise = (url) => {
     return httpRequest(url, REQUEST_TIMEOUT);
 };
 
+// replace the Cookie header of request options with the current session cookie
+function withCurrentCookie(options) {
+	const requestOptions = typeof options === 'string' ? { uri: options } : Object.assign({}, options);
+	const headers = Object.assign({}, httpRequest.normalizeHeaders(requestOptions.headers));
+	delete headers.Cookie;
+	delete headers.cookie;
+	if (cookie) {
+		headers.Cookie = cookie;
+	}
+	requestOptions.headers = headers;
+	return requestOptions;
+}
+
 async function asyncRequest(url) {
 	try {
         let result = await requestPromise(url);
         if ((result.response.statusCode === 401 || result.response.statusCode === 403) && password) {
-            adapter.log.warn('HomePilot session expired. Re-authenticating once.');
+            if (Date.now() - lastAuthenticationFailure < AUTH_RETRY_DELAY) {
+                // last login attempt failed recently -> do not hammer the HomePilot
+                return { statusCode: result.response.statusCode, body: result.body };
+            }
+            adapter.log.info('HomePilot session expired. Re-authenticating once.');
             await authenticate();
-            result = await requestPromise(url);
+            result = await requestPromise(withCurrentCookie(url));
         }
         return { statusCode: result.response.statusCode, body: result.body };
     } catch (error) {
@@ -441,6 +460,14 @@ async function Measure(stateId, callback) {
 	});
 }
 
+function pruneConnectionStatus(prefix, activeIds) {
+	for (const source of Array.from(connectionStatus.keys())) {
+		if (source.startsWith(prefix) && !activeIds.includes(source.substring(prefix.length))) {
+			connectionStatus.delete(source);
+		}
+	}
+}
+
 function updateConnectionStatus(source, unreach) {
 	connectionStatus.set(source, unreach);
 	const isUnreachable = getAggregateConnectionStatus(connectionStatus);
@@ -492,8 +519,15 @@ async function main() {
     adapter.log.debug('Homepilot adapter started...');
 	
 	if (password !== undefined && password != null && password.length > 0) {
-		await authenticate();
-		updateConnectionStatus('authentication', false);
+		try {
+			await authenticate();
+		} catch (error) {
+			if (error.loginRejected && await migratePlainTextPassword()) {
+				return; // adapter restarts with the encrypted password
+			}
+			// keep polling: requests answered with 401/403 trigger a new login (at most every 60s)
+			adapter.log.error('HomePilot login failed: ' + error.message + (error.loginRejected ? ' - please check the password in the instance settings' : ' - will retry'));
+		}
 	} else {
 		password = undefined;
 		
@@ -562,11 +596,49 @@ async function main() {
 
 async function authenticate() {
 	if (!authenticationPromise) {
-		authenticationPromise = performAuthentication().finally(function() {
-			authenticationPromise = null;
-		});
+		authenticationPromise = performAuthentication()
+			.then(function() {
+				lastAuthenticationFailure = 0;
+				updateConnectionStatus('authentication', false);
+			}, function(error) {
+				lastAuthenticationFailure = Date.now();
+				updateConnectionStatus('authentication', true);
+				throw error;
+			})
+			.finally(function() {
+				authenticationPromise = null;
+			});
 	}
 	return authenticationPromise;
+}
+
+/**
+ * Up to version 0.0.75 the password was stored in plain text. Since then it is
+ * stored encrypted (encryptedNative), so an old plain text value is "decrypted"
+ * to garbage by the js-controller. If the login is rejected, try the raw stored
+ * value once and, if it works, store it encrypted. Changing the instance object
+ * restarts the adapter.
+ */
+async function migratePlainTextPassword() {
+	const obj = await adapter.getForeignObjectAsync('system.adapter.' + adapter.namespace);
+	const raw = obj && obj.native ? obj.native.password : undefined;
+
+	if (typeof raw !== 'string' || raw.trim() === '' || raw.trim() === password || raw.startsWith('$/aes')) {
+		return false;
+	}
+
+	const decryptedPassword = password;
+	password = raw.trim();
+	try {
+		await performAuthentication();
+	} catch (error) {
+		password = decryptedPassword;
+		return false;
+	}
+
+	adapter.log.info('Migrating stored HomePilot password to encrypted storage, adapter will restart.');
+	await adapter.extendForeignObjectAsync(obj._id, { native: { password: adapter.encrypt(raw) } });
+	return true;
 }
 
 async function performAuthentication() {
@@ -608,10 +680,12 @@ async function performAuthentication() {
 	});
 
 	if (loginResponse.response.statusCode !== 200) {
-		throw new Error('Authentication failed with HTTP ' + loginResponse.response.statusCode);
+		const error = new Error('Authentication failed with HTTP ' + loginResponse.response.statusCode);
+		error.loginRejected = true;
+		throw error;
 	}
 
-	cookie = loginResponse.response.headers['set-cookie'];
+	cookie = httpRequest.toCookieHeader(loginResponse.response.headers['set-cookie']);
 	adapter.log.debug('Authentication successful');
 }
 
@@ -2667,7 +2741,7 @@ async function doSpecialAdditional(element, type, deviceNumberId, hashMapName) {
 	adapter.log.debug('finished reading Homepilot doSpecialAdditional for ' + element);
 
 	// Write connection status
-	updateConnectionStatus('special-' + element, unreach);
+	updateConnectionStatus('special-' + type + '-' + element, unreach);
 }
 
 async function doAdditional(toDoList, type) {
@@ -2700,6 +2774,8 @@ async function doAdditional(toDoList, type) {
 						elementsToWork.push({elementJSON : elementJSON, element : element});
 					}
 				}
+				// forget connection errors of devices that are no longer processed (e.g. removed)
+				pruneConnectionStatus('special-' + type + '-', elementsToWork.map((item) => String(item.element)));
 				for (let index = 0; index < elementsToWork.length; index+=20) {
 					let batch = elementsToWork.slice(index, index + 20);
 					await Promise.all(batch.map(async (item) => {	

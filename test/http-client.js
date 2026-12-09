@@ -32,4 +32,13 @@ describe('HTTP client', () => {
             body: '{"ok":true}'
         });
     });
+
+    it('builds a Cookie header from Set-Cookie values without attributes', () => {
+        const { toCookieHeader } = httpRequest;
+        expect(toCookieHeader(['HPSESSION=abc; Path=/; HttpOnly', 'other=1; Max-Age=60']))
+            .to.equal('HPSESSION=abc; other=1');
+        expect(toCookieHeader('HPSESSION=abc; Path=/')).to.equal('HPSESSION=abc');
+        expect(toCookieHeader([])).to.equal(undefined);
+        expect(toCookieHeader(null)).to.equal(undefined);
+    });
 });
