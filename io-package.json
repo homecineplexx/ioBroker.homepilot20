@@ -1,8 +1,20 @@
 {
     "common": {
         "name": "homepilot20",
-        "version": "0.0.76",
+        "version": "0.0.77",
 		"news": {
+			"0.0.77":{
+                "en": "password is now really stored encrypted (existing password is migrated automatically), updated dev dependencies",
+                "de": "Passwort wird jetzt wirklich verschlüsselt gespeichert (bestehendes Passwort wird automatisch migriert), Entwicklungsabhängigkeiten aktualisiert",
+                "ru": "пароль теперь действительно хранится в зашифрованном виде (существующий пароль переносится автоматически), обновлены зависимости для разработки",
+                "pt": "a senha agora é realmente armazenada criptografada (a senha existente é migrada automaticamente), dependências de desenvolvimento atualizadas",
+                "nl": "wachtwoord wordt nu echt versleuteld opgeslagen (bestaand wachtwoord wordt automatisch gemigreerd), ontwikkelafhankelijkheden bijgewerkt",
+                "fr": "le mot de passe est désormais réellement stocké chiffré (le mot de passe existant est migré automatiquement), dépendances de développement mises à jour",
+                "it": "la password ora viene davvero salvata crittografata (la password esistente viene migrata automaticamente), dipendenze di sviluppo aggiornate",
+                "es": "la contraseña ahora se guarda realmente cifrada (la contraseña existente se migra automáticamente), dependencias de desarrollo actualizadas",
+                "pl": "hasło jest teraz naprawdę przechowywane w postaci zaszyfrowanej (istniejące hasło jest migrowane automatycznie), zaktualizowano zależności deweloperskie",
+                "zh-cn": "密码现在真正以加密方式存储（现有密码会自动迁移），更新了开发依赖"
+            },
 			"0.0.76":{
                 "en": "requires Node.js >= 22.19.0, replaced request and crypto-js, password is stored encrypted (migrated automatically), new connection states, automatic re-login, added device 99999975 Philips Hue RGB Lightbar and additional attributes for 27601565",
                 "de": "Benötigt Node.js >= 22.19.0, request und crypto-js ersetzt, Passwort wird verschlüsselt gespeichert (automatische Migration), neue Verbindungs-Datenpunkte, automatischer Re-Login, neues Gerät 99999975 Philips Hue RGB Lightbar und zusätzliche Attribute für 27601565",

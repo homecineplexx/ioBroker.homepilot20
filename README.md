@@ -21,7 +21,7 @@ If you like my work, please consider a personal donation
 
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 0.0.77      (09.12.2026)
 * (homecineplexx)  fixed: password is now really stored encrypted (encryptedNative was at the wrong place in 0.0.76) - an existing password is migrated automatically on first start
 * (homecineplexx)  updated dev dependencies, removed gulp
 
