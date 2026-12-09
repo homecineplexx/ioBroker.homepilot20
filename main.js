@@ -16,7 +16,6 @@ var transmitterCreateHashmap = new HashMap();
 var sceneCreateHashmap = new HashMap();
 var writeStateHashmap = new HashMap();
 
-var lang = 'de';
 var ip = '';
 var sync_actuators = 4;
 var sync_sensors = 3;
@@ -97,7 +96,7 @@ function startAdapter(options) {
 				adapter.log.info('terminating homepilot20 adapter');
 				stopReadHomepilot();
 				callback();
-			} catch (e) {
+			} catch {
 				callback();
 			}
 		},
@@ -290,7 +289,7 @@ async function controlHomepilot(id, input) {
 		} else if (deviceNumberId == '32501812' /*DuoFern-Raumthermostat-9485*/ ||
 		           deviceNumberId == '13501001' /*Thermostat premium smart-13501001*/) {
 			//range 40°C-400°C in 0.5°C steps
-			var val = (parseFloat(input)*10);
+			val = (parseFloat(input)*10);
 			
 			if (val < 40) {
 				val = 40;
@@ -633,7 +632,7 @@ async function migratePlainTextPassword() {
 	password = raw.trim();
 	try {
 		await performAuthentication();
-	} catch (error) {
+	} catch {
 		password = decryptedPassword;
 		return false;
 	}
@@ -908,7 +907,6 @@ function calculatePath(result, type) {
 	}
 	
 	var deviceId   = result.did;
-	var deviceName = result.name;
 	var deviceNumber = deviceNumberNormalize(result.deviceNumber);
 	
 	path = type + '.' + deviceId + '-' + deviceNumber;
@@ -1364,7 +1362,6 @@ function calculatePath(result, type) {
 }
 
 function createCommon(result) {
-	var deviceName = result.name;
 	var deviceId   = result.did;
 		
 	// create Channel DeviceID
@@ -1498,7 +1495,6 @@ function createActuatorStates(result, type) {
         }
 
 		var deviceNumber = deviceNumberNormalize(result.deviceNumber);
-		var deviceName = result.name;
 		var deviceId   = result.did;
 		
 		createCommon(result);
@@ -1933,7 +1929,6 @@ function createSensorStates(result, type) {
         }
 
 		var deviceNumber = deviceNumberNormalize(result.deviceNumber);
-		var deviceName = result.name;
 		var deviceId   = result.did;
 		
 		createCommon(result);
@@ -2243,7 +2238,6 @@ function createTransmitterStates(result, type) {
         }
 
 		var deviceNumber = deviceNumberNormalize(result.deviceNumber);
-		var deviceName = result.name;
 		var deviceId   = result.did;
 		
 		createCommon(result);
@@ -3398,7 +3392,6 @@ async function doAdditional(toDoList, type) {
 								case "32160211": /*DuoFern-Wandtaster-9494*/
 									if(await IsAutomaticRefreshAttributesActivated(type + '.' + element + '-' + deviceNumberId)){										
 										elementJSON = await limitedGetSpecificAdditional(element);
-										var timestamp;
 
                                         searchElement = elementJSON.capabilities.filter((x)=>x.name === "KEY_OFF_CH1_EVT");
                                         if (searchElement && searchElement != '') {
@@ -3429,7 +3422,6 @@ async function doAdditional(toDoList, type) {
 								case "32501973": /*DuoFern-Wandtaster-1-Kanal-9494-3*/
 									if(await IsAutomaticRefreshAttributesActivated(type + '.' + element + '-' + deviceNumberId)){
 										elementJSON =await limitedGetSpecificAdditional(element);
-										var timestamp;
 
                                         searchElement = elementJSON.capabilities.filter((x)=>x.name === "KEY_PUSH_CH1_EVT");
                                         if (searchElement && searchElement != '') {
@@ -3446,7 +3438,7 @@ async function doAdditional(toDoList, type) {
 									break;
 									
 								default:
-									adapter.log.debug('Unknown ' + type + ' additional for deviceNumber=' + deviceNumber +'. For implementation, please contact the developer on GIT repo.');
+									adapter.log.debug('Unknown ' + type + ' additional for deviceNumber=' + deviceNumberId +'. For implementation, please contact the developer on GIT repo.');
 							}
 						}catch(error){
 							adapter.log.warn('Read ' + type + '/additional info -> Cannot connect to Homepilot: ' + error );		
