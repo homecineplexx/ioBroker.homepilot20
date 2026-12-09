@@ -13,6 +13,7 @@
                 "it": "la password ora viene davvero salvata crittografata (la password esistente viene migrata automaticamente), dipendenze di sviluppo aggiornate",
                 "es": "la contraseña ahora se guarda realmente cifrada (la contraseña existente se migra automáticamente), dependencias de desarrollo actualizadas",
                 "pl": "hasło jest teraz naprawdę przechowywane w postaci zaszyfrowanej (istniejące hasło jest migrowane automatycznie), zaktualizowano zależności deweloperskie",
+                "uk": "пароль тепер дійсно зберігається в зашифрованому вигляді (наявний пароль переноситься автоматично), оновлено залежності для розробки",
                 "zh-cn": "密码现在真正以加密方式存储（现有密码会自动迁移），更新了开发依赖"
             },
             "0.0.76": {
@@ -25,19 +26,8 @@
                 "it": "richiede Node.js >= 22.19.0, sostituiti request e crypto-js, la password viene salvata crittografata (migrazione automatica), nuovi stati di connessione, nuovo login automatico, aggiunto il dispositivo 99999975 Philips Hue RGB Lightbar e attributi aggiuntivi per 27601565",
                 "es": "requiere Node.js >= 22.19.0, se reemplazaron request y crypto-js, la contraseña se guarda cifrada (migración automática), nuevos estados de conexión, reinicio de sesión automático, añadido el dispositivo 99999975 Philips Hue RGB Lightbar y atributos adicionales para 27601565",
                 "pl": "wymaga Node.js >= 22.19.0, zastąpiono request i crypto-js, hasło jest przechowywane w postaci zaszyfrowanej (automatyczna migracja), nowe stany połączenia, automatyczne ponowne logowanie, dodano urządzenie 99999975 Philips Hue RGB Lightbar i dodatkowe atrybuty dla 27601565",
+                "uk": "потрібен Node.js >= 22.19.0, замінено request і crypto-js, пароль зберігається в зашифрованому вигляді (автоматична міграція), нові стани підключення, автоматичний повторний вхід, додано пристрій 99999975 Philips Hue RGB Lightbar і додаткові атрибути для 27601565",
                 "zh-cn": "需要 Node.js >= 22.19.0，替换了 request 和 crypto-js，密码现已加密存储（自动迁移），新增连接状态，自动重新登录，新增设备 99999975 Philips Hue RGB Lightbar 以及 27601565 的附加属性"
-            },
-            "0.0.75": {
-                "en": "added new device 10502001 HomePilot Zeitschaltuhr premium smart",
-                "de": "Neues Gerät 10502001 HomePilot Zeitschaltuhr premium smart",
-                "ru": "добавлено новое устройство 10502001 HomePilot Zeitschaltuhr premium smart",
-                "pt": "adicionado novo dispositivo 10502001 HomePilot Zeitschaltuhr premium smart",
-                "nl": "nieuw apparaat toegevoegd 10502001 HomePilot Zeitschaltuhr premium smart",
-                "fr": "ajout d'un nouvel appareil 10502001 HomePilot Zeitschaltuhr premium smart",
-                "it": "aggiunto nuovo dispositivo 10502001 HomePilot Zeitschaltuhr premium smart",
-                "es": "añadido nuevo dispositivo 10502001 HomePilot Zeitschaltuhr premium smart",
-                "pl": "dodano nowe urządzenie 10502001 HomePilot Zeitschaltuhr premium smart",
-                "zh-cn": "添加了新设备 10502001 HomePilot Zeitschaltuhr premium smart"
             },
             "0.0.74": {
                 "en": "adapt Login Request method after Rademacher changed API",
@@ -49,6 +39,7 @@
                 "it": "Adattare il metodo di richiesta di accesso dopo che Rademacher ha modificato l'API.",
                 "es": "Adaptar el método de solicitud de inicio de sesión después de que Rademacher cambiara la API.",
                 "pl": "dostosuj metodę żądania logowania po zmianie API przez Rademachera",
+                "uk": "адаптовано метод запиту входу після зміни API Rademacher",
                 "zh-cn": "在 Rademacher 更改 API 后，调整登录请求方法"
             },
             "0.0.73": {
@@ -61,10 +52,11 @@
                 "it": "Adattare il metodo di richiesta dopo che Rademacher ha modificato l'API.",
                 "es": "Adaptar el método de solicitud después de que Rademacher cambiara la API",
                 "pl": "metoda żądania adaptacji po zmianie API przez Rademachera",
+                "uk": "адаптовано метод запиту після зміни API Rademacher",
                 "zh-cn": "在 Rademacher 更改 API 后，调整请求方法"
             },
             "0.0.72": {
-                "en": "Neues Gerät 14771002 Tür- und Fensterkontakt smart hinzugefügt",
+                "en": "added new device 14771002 Tür- und Fensterkontakt smart",
                 "de": "added new device 14771002 Tür- und Fensterkontakt smart",
                 "ru": "добавлено новое устройство 14771002 Tür- und Fensterkontakt smart",
                 "pt": "adicionado novo dispositivo 14771002 Tür- und Fensterkontakt smart",
@@ -73,6 +65,7 @@
                 "it": "aggiunto nuovo dispositivo 14771002 Tür- und Fensterkontakt smart",
                 "es": "añadido nuevo dispositivo 14771002 Tür- und Fensterkontakt smart",
                 "pl": "dodano nowe urządzenie 14771002 Tür- und Fensterkontakt smart",
+                "uk": "додано новий пристрій 14771002 Tür- und Fensterkontakt smart",
                 "zh-cn": "添加了新设备 14771002 Tür- und Fensterkontakt smart"
             },
             "0.0.71": {
@@ -85,6 +78,7 @@
                 "it": "risolto un problema durante la lettura del nuovo sensore - parte 3",
                 "es": "Se solucionó un problema durante la lectura del nuevo sensor - parte 3",
                 "pl": "naprawiono problem podczas odczytu nowego czujnika - część 3",
+                "uk": "виправлено помилку під час зчитування нового датчика - частина 3",
                 "zh-cn": "修复了读取新传感器时出现的问题 - 第 3 部分"
             },
             "0.0.70": {
@@ -97,79 +91,8 @@
                 "it": "risolto un problema durante la lettura del nuovo sensore - parte 2",
                 "es": "Se solucionó un problema durante la lectura del nuevo sensor - parte 2",
                 "pl": "naprawiono problem podczas odczytu nowego czujnika - część 2",
+                "uk": "виправлено помилку під час зчитування нового датчика - частина 2",
                 "zh-cn": "修复了读取新传感器时出现的问题 - 第 2 部分"
-            },
-            "0.0.69": {
-                "en": "fixed an issue during reading new sensor",
-                "de": "ein Problem beim Lesen neuer Sensoren behoben",
-                "ru": "исправлена ​​проблема при считывании нового датчика",
-                "pt": "corrigiu um problema durante a leitura do novo sensor",
-                "nl": "een probleem opgelost tijdens het lezen van een nieuwe sensor",
-                "fr": "correction d'un problème lors de la lecture d'un nouveau capteur",
-                "it": "risolto un problema durante la lettura del nuovo sensore",
-                "es": "Se solucionó un problema durante la lectura del nuevo sensor.",
-                "pl": "naprawiono problem podczas odczytu nowego czujnika",
-                "zh-cn": "修复了读取新传感器时出现的问题"
-            },
-            "0.0.68": {
-                "en": "SyncTime is 0 means deactivated sync",
-                "de": "SyncTime ist 0 bedeutet deaktivierte Synchronisierung",
-                "ru": "SyncTime = 0 означает отключенную синхронизацию.",
-                "pt": "SyncTime é 0 significa sincronização desativada",
-                "nl": "SyncTime is 0 betekent gedeactiveerde synchronisatie",
-                "fr": "SyncTime est 0, ce qui signifie que la synchronisation est désactivée",
-                "it": "SyncTime è 0 significa sincronizzazione disattivata",
-                "es": "SyncTime es 0 significa sincronización desactivada",
-                "pl": "SyncTime wynosi 0, co oznacza wyłączoną synchronizację",
-                "zh-cn": "SyncTime 为 0 表示已停用同步"
-            },
-            "0.0.67": {
-                "en": "different changes for adapter check and set default SyncTime if 0",
-                "de": "verschiedene Änderungen für Adapterprüfung und Standard-SyncTime auf 0 setzen",
-                "ru": "различные изменения для проверки адаптера и установки SyncTime по умолчанию, если 0",
-                "pt": "diferentes alterações para a verificação do adaptador e definição do SyncTime padrão se 0",
-                "nl": "verschillende wijzigingen voor adaptercontrole en instellen van standaard SyncTime als 0",
-                "fr": "différentes modifications pour la vérification de l'adaptateur et la définition de SyncTime par défaut si 0",
-                "it": "diverse modifiche per il controllo dell'adattatore e l'impostazione predefinita di SyncTime se 0",
-                "es": "Diferentes cambios para la verificación del adaptador y la configuración del SyncTime predeterminado si es 0",
-                "pl": "różne zmiany w sprawdzaniu adaptera i ustawieniu domyślnego SyncTime, jeśli 0",
-                "zh-cn": "适配器检查的不同变化，如果为 0，则设置默认 SyncTime"
-            },
-            "0.0.66": {
-                "en": "added sequential polling and the possibility to control the polling cycles",
-                "de": "Sequentielles Polling und die Möglichkeit zur Steuerung der Polling-Zyklen hinzugefügt",
-                "ru": "добавлен последовательный опрос и возможность управления циклами опроса",
-                "pt": "acrescentou a votação sequencial e a possibilidade de controlar os ciclos de votação",
-                "nl": "sequentiële polling toegevoegd en de mogelijkheid om de pollingcycli te controleren",
-                "fr": "ajout d'un sondage séquentiel et de la possibilité de contrôler les cycles de sondage",
-                "it": "aggiunto il polling sequenziale e la possibilità di controllare i cicli di polling",
-                "es": "Se agregó sondeo secuencial y la posibilidad de controlar los ciclos de sondeo",
-                "pl": "dodano sondowanie sekwencyjne i możliwość kontrolowania cykli sondowania",
-                "zh-cn": "增加了顺序轮询和控制轮询周期的可能性"
-            },
-            "0.0.65": {
-                "en": "added new device DeltaDore-Zigbee-Stick-Easy Plug F16EM",
-                "de": "neues Gerät DeltaDore-Zigbee-Stick-Easy Plug F16EM hinzugefügt",
-                "ru": "добавлено новое устройство DeltaDore-Zigbee-Stick-Easy Plug F16EM",
-                "pt": "adicionado novo dispositivo DeltaDore-Zigbee-Stick-Easy Plug F16EM",
-                "nl": "nieuw apparaat toegevoegd DeltaDore-Zigbee-Stick-Easy Plug F16EM",
-                "fr": "ajout d'un nouvel appareil DeltaDore-Zigbee-Stick-Easy Plug F16EM",
-                "it": "aggiunto nuovo dispositivo DeltaDore-Zigbee-Stick-Easy Plug F16EM",
-                "es": "Se agregó el nuevo dispositivo DeltaDore-Zigbee-Stick-Easy Plug F16EM",
-                "pl": "dodano nowe urządzenie DeltaDore-Zigbee-Stick-Easy Plug F16EM",
-                "zh-cn": "添加了新设备 DeltaDore-Zigbee-Stick-Easy Plug F16EM"
-            },
-            "0.0.64": {
-                "en": "fixed typo",
-                "de": "Tippfehler behoben",
-                "ru": "исправлена ​​опечатка",
-                "pt": "erro de digitação corrigido",
-                "nl": "typfout opgelost",
-                "fr": "correction d'une erreur typographique",
-                "it": "corretto errore di battitura",
-                "es": "error tipográfico corregido",
-                "pl": "naprawiona literówka",
-                "zh-cn": "修正了拼写错误"
             }
         },
         "titleLang": {
@@ -227,12 +150,17 @@
         "materializeTab": true,
         "dependencies": [
             {
-                "js-controller": ">=5.0.19"
+                "js-controller": ">=6.0.11"
             }
         ],
         "connectionType": "local",
         "dataSource": "poll",
-        "tier": 2
+        "tier": 2,
+        "globalDependencies": [
+            {
+                "admin": ">=7.6.17"
+            }
+        ]
     },
     "encryptedNative": [
         "password"
