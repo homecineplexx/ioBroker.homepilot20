@@ -1079,6 +1079,10 @@ function calculatePath(result, type) {
 		case "27601565":
 			deviceType = 'DuoFern-Rohrmotor';
 			deviceRole = 'level.blind';
+			
+			if (type == 'Actuator' && !isBridge) {
+				additionalDeviceSettings.push(deviceId);
+			}
 			break;
 		
 		case "45059071":
@@ -3162,6 +3166,7 @@ async function doAdditional(toDoList, type) {
 									break;
 
 								case "35000662": /*DuoFern-Rohrmotor-Aktor*/
+								case "27601565": /*DuoFern-Rohrmotor*/
 								    searchElement = elementJSON.capabilities.filter((x)=>x.name === "AUTO_MODE_CFG");
                                     if (searchElement && searchElement != '') {
                                         value = (searchElement)[0].value;

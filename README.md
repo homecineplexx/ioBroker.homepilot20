@@ -29,6 +29,7 @@ If you like my work, please consider a personal donation
 * (homecineplexx)  automatic re-login when the HomePilot session expires or the first login failed
 * (homecineplexx)  station.Sync_*_Time / Overall_Sync_Time are now numbers in ms (were text before)
 * (homecineplexx)  validation of host, port and polling intervals
+* (homecineplexx)  added additional attributes (automatic, time, sun, dawn, dusk, wind, rain) for device 27601565 DuoFern Rohrmotor
 
 ### 0.0.75      (24.11.2026)
 * (homecineplexx)  added new device 10502001 HomePilot Zeitschaltuhr premium smart
