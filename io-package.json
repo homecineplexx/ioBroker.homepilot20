@@ -14,7 +14,7 @@
                 "es": "añadido nuevo dispositivo 10502001 HomePilot Zeitschaltuhr premium smart",
                 "pl": "dodano nowe urządzenie 10502001 HomePilot Zeitschaltuhr premium smart",
                 "zh-cn": "添加了新设备 10502001 HomePilot Zeitschaltuhr premium smart"
-            }
+            },
             "0.0.74":{
                 "en": "adapt Login Request method after Rademacher changed API",
                 "de": "Die Login-Anfragemethode wurde nach der API-Änderung von Rademacher angepasst.",
