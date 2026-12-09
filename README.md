@@ -21,6 +21,9 @@ If you like my work, please consider a personal donation
 
 
 ## Changelog
+### **WORK IN PROGRESS**
+* (homecineplexx)  Adapter requires node.js >= 22.19.0 now
+
 ### 0.0.75      (24.11.2026)
 * (Kadoga1210)  added new device 10502001 HomePilot Zeitschaltuhr premium smart
 
