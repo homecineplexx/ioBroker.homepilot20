@@ -17,6 +17,11 @@
 	},
 	"description": "Homepilot 2.0 adapter",
 	"devDependencies": {
+		"@alcalzone/release-script": "^5.2.1",
+		"@alcalzone/release-script-plugin-iobroker": "^5.2.0",
+		"@alcalzone/release-script-plugin-license": "^5.2.2",
+		"@alcalzone/release-script-plugin-manual-review": "^5.2.0",
+		"@iobroker/eslint-config": "^2.3.4",
 		"@iobroker/testing": "^6.3.4"
 	},
 	"homepage": "https://github.com/homecineplexx/ioBroker.homepilot20",
@@ -31,6 +36,13 @@
 	],
 	"license": "MIT",
 	"main": "main.js",
+	"files": [
+		"admin/",
+		"lib/",
+		"io-package.json",
+		"LICENSE",
+		"main.js"
+	],
 	"readmeFilename": "README.md",
 	"repository": {
 		"type": "git",
@@ -40,6 +52,8 @@
 		"test": "npm run test:package && npm run test:unit",
 		"test:package": "mocha test/package --exit",
 		"test:unit": "mocha test/unit test/connection-status test/http-client --exit",
-		"test:integration": "mocha test/integration --exit"
+		"test:integration": "mocha test/integration --exit",
+		"lint": "eslint -c eslint.config.mjs .",
+		"release": "release-script"
 	}
 }
