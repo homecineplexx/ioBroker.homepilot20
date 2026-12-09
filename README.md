@@ -30,6 +30,7 @@ If you like my work, please consider a personal donation
 * (homecineplexx)  station.Sync_*_Time / Overall_Sync_Time are now numbers in ms (were text before)
 * (homecineplexx)  validation of host, port and polling intervals
 * (homecineplexx)  added additional attributes (automatic, time, sun, dawn, dusk, wind, rain) for device 27601565 DuoFern Rohrmotor
+* (homecineplexx)  added new device 99999975 Philips Hue RGB Lightbar
 
 ### 0.0.75      (24.11.2026)
 * (homecineplexx)  added new device 10502001 HomePilot Zeitschaltuhr premium smart

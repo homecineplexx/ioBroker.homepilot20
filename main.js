@@ -305,6 +305,7 @@ async function controlHomepilot(id, input) {
 		} else if (deviceNumberId == '99999981' /*Philips-Hue-Weiße-Lampe*/ ||
 				   deviceNumberId == '99999982' /*Philips-Hue-Ambiance-Spot*/ ||
 				   deviceNumberId == '99999983' /*Philips-Hue-RGB-Lampe*/ ||
+				   deviceNumberId == '99999975' /*Philips-Hue-RGB-Lightbar*/ ||
                    deviceNumberId == '35144001' /*addZ White + Colour E14 LED*/ ||
                    deviceNumberId == '99999974' /*Innr GUI10 (white ambiance)*/ ||
                    deviceNumberId == '35104001' /*Rademacher addZ GU10*/ ) {
@@ -341,6 +342,7 @@ async function controlHomepilot(id, input) {
 		if (deviceNumberId == '99999981' /*Philips-Hue-Weiße-Lampe*/ ||
 			deviceNumberId == '99999982' /*Philips-Hue-Ambiance-Spot*/ ||
 			deviceNumberId == '99999983' /*Philips-Hue-RGB-Lampe*/ ||
+			deviceNumberId == '99999975' /*Philips-Hue-RGB-Lightbar*/ ||
             deviceNumberId == '35144001' /*addZ White + Colour E14 LED*/ ||
             deviceNumberId == '99999974' /*Innr GUI10 (white ambiance)*/ ||
             deviceNumberId == '35104001' /*Rademacher addZ GU10*/ ) {
@@ -1304,6 +1306,10 @@ function calculatePath(result, type) {
 			deviceType = 'Philips-Hue-RGB-Lampe';
             break;
 
+		case "99999975":
+			deviceType = 'Philips-Hue-RGB-Lightbar';
+            break;
+
 		case "35104001":
             deviceType = 'Rademacher addZ GU10';
             break;
@@ -1631,6 +1637,7 @@ function createActuatorStates(result, type) {
 				deviceNumber != '99999981' /*Philips-Hue-Weiße-Lampe*/ &&
 				deviceNumber != '99999982' /*Philips-Hue-Ambiance-Spot*/ &&
 				deviceNumber != '99999983' /*Philips-Hue-RGB-Lampe*/ &&
+				deviceNumber != '99999975' /*Philips-Hue-RGB-Lightbar*/ &&
                 deviceNumber != '35144001' /*addZ White + Colour E14 LED*/ &&
                 deviceNumber != '99999974' /*Innr GUI10 (white ambiance)*/ &&
                 deviceNumber != '35104001' /*Rademacher addZ GU10*/ ) {
@@ -1837,6 +1844,7 @@ function createActuatorStates(result, type) {
 		if (deviceNumber == '99999981' /*Philips-Hue-Weiße-Lampe*/ ||
 			deviceNumber == '99999982' /*Philips-Hue-Ambiance-Spot*/ ||
 			deviceNumber == '99999983' /*Philips-Hue-RGB-Lampe*/ ||
+			deviceNumber == '99999975' /*Philips-Hue-RGB-Lightbar*/ ||
             deviceNumber == '35144001' /*addZ White + Colour E14 LED*/ ||
             deviceNumber == '99999974' /*Innr GUI10 (white ambiance)*/ ||
             deviceNumber == '35104001' /*Rademacher addZ GU10*/ ) {
@@ -2436,6 +2444,7 @@ function writeActuatorStates(result, type) {
 			deviceNumber != '99999981' /*Philips-Hue-Weiße-Lampe*/ &&
 			deviceNumber != '99999982' /*Philips-Hue-Ambiance-Spot*/ &&
 			deviceNumber != '99999983' /*Philips-Hue-RGB-Lampe*/ &&
+			deviceNumber != '99999975' /*Philips-Hue-RGB-Lightbar*/ &&
             deviceNumber != '35144001' /*addZ White + Colour E14 LED*/ &&
             deviceNumber != '99999974' /*Innr GUI10 (white ambiance)*/ &&
             deviceNumber != '35104001' /*Rademacher addZ GU10*/ ) {
@@ -2483,6 +2492,7 @@ function writeActuatorStates(result, type) {
 		if (deviceNumber == '99999981' /*Philips-Hue-Weiße-Lampe*/ ||
 			deviceNumber == '99999982' /*Philips-Hue-Ambiance-Spot*/ ||
 			deviceNumber == '99999983' /*Philips-Hue-RGB-Lampe*/ ||
+			deviceNumber == '99999975' /*Philips-Hue-RGB-Lightbar*/ ||
             deviceNumber == '35144001' /*addZ White + Colour E14 LED*/ ||
             deviceNumber == '99999974' /*Innr GUI10 (white ambiance)*/ ||
             deviceNumber == '35104001' /*Rademacher addZ GU10*/ ) {

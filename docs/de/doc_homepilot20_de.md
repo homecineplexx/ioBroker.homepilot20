@@ -54,6 +54,7 @@ Für Sensor und Transmitter ist hartkodiert 3s eingestellt. Cameras werden momen
 |   99999982    |  Philips Hue Ambiance Spot                   |                            | level.dimmer           |         | Actuator             | 0 - 100 %  |
 |               |                                              |                            | level.color.temperature|         | Actuator             | 153 - 500  |
 |   99999983    |  Philips Hue RGB Lampe                       |                            | level.dimmer           |         | Actuator             | 0 - 100 %  |
+|   99999975    |  Philips Hue RGB Lightbar                    |                            | level.dimmer           |         | Actuator             | 0 - 100 %  |
 |               |                                              |                            | level.color.temperature|         | Actuator             | 153 - 500  |
 |               |                                              |                            | level.rgb              |         | Actuator             |   RGB      |
 |   32001664    |  DuoFern Rauchmelder                         |                            | text                   |  9481   | Sensor               |            |
