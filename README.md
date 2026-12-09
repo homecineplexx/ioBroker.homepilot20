@@ -21,6 +21,10 @@ If you like my work, please consider a personal donation
 
 
 ## Changelog
+### **WORK IN PROGRESS**
+* (homecineplexx)  fixed: password is now really stored encrypted (encryptedNative was at the wrong place in 0.0.76) - an existing password is migrated automatically on first start
+* (homecineplexx)  updated dev dependencies, removed gulp
+
 ### 0.0.76      (09.12.2026)
 * (homecineplexx)  Adapter requires node.js >= 22.19.0 now
 * (homecineplexx)  replaced deprecated request and crypto-js by Node.js fetch and node:crypto

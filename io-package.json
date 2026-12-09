@@ -222,11 +222,14 @@
         ],
         "connectionType": "local",
         "dataSource": "poll",
-        "tier": 2,
-        "encryptedNative": [
-            "password"
-        ]
+        "tier": 2
     },
+    "encryptedNative": [
+        "password"
+    ],
+    "protectedNative": [
+        "password"
+    ],
     "native":{  
         "homepilotip":"",
         "homepilotport":"",
