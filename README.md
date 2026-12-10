@@ -1,18 +1,55 @@
 ![Logo](admin/homepilot.png)
-# ioBroker20.homepilot
+# ioBroker.homepilot20
 
-![Number of Installations](http://iobroker.live/badges/homepilot20-installed.svg) ![Number of Installations](http://iobroker.live/badges/homepilot20-stable.svg) [![NPM version](http://img.shields.io/npm/v/iobroker.homepilot20.svg)](https://www.npmjs.com/package/iobroker.homepilot20)
+[![NPM version](https://img.shields.io/npm/v/iobroker.homepilot20.svg)](https://www.npmjs.com/package/iobroker.homepilot20)
 [![Downloads](https://img.shields.io/npm/dm/iobroker.homepilot20.svg)](https://www.npmjs.com/package/iobroker.homepilot20)
+![Number of Installations](https://iobroker.live/badges/homepilot20-installed.svg)
+![Current version in stable repository](https://iobroker.live/badges/homepilot20-stable.svg)
+[![Test and Release](https://github.com/homecineplexx/ioBroker.homepilot20/actions/workflows/test-and-release.yml/badge.svg)](https://github.com/homecineplexx/ioBroker.homepilot20/actions/workflows/test-and-release.yml)
 
 [![NPM](https://nodei.co/npm/iobroker.homepilot20.png?downloads=true)](https://nodei.co/npm/iobroker.homepilot20/)
 
-[![Codacy Badge](https://api.codacy.com/project/badge/Grade/41e0e541711c47b996f11a2439a6663c)](https://www.codacy.com/app/homecineplexx/ioBroker.homepilot20?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=homecineplexx/ioBroker.homepilot20&amp;utm_campaign=Badge_Grade)
+## homepilot20 adapter for ioBroker
 
-**Tests:** Linux/Mac: [![Travis-CI](http://img.shields.io/travis/homecineplexx/ioBroker.homepilot20/master.svg)](https://travis-ci.com/homecineplexx/ioBroker.homepilot20)
-Windows: [![AppVeyor](https://ci.appveyor.com/api/projects/status/github/homecineplexx/ioBroker.homepilot20?branch=master&svg=true)](https://ci.appveyor.com/project/homecineplexx/ioBroker-homepilot20/)
+This adapter connects ioBroker with the Rademacher **HomePilot 2 (9496-2)**, **HomePilot 3 (9496-3)** and the **Start2Smart Bridge**
+(firmware 5.0.39 or newer) via the local REST API of the station. It reads and controls the devices that are paired with the HomePilot,
+e.g. DuoFern roller shutters, belt winders, switches, dimmers, thermostats, sensors and wall transmitters, as well as scenes.
 
+Manufacturer website: [Rademacher](https://www.rademacher.de)
 
-:de: [Dokumentation](/docs/de/doc_homepilot20_de.md)
+This adapter is independent of the older adapter `homepilot`; it uses the REST API that is available since HomePilot firmware 5.0.39.
+
+### Device types
+* **Actuator** – devices that can be controlled (e.g. roller shutters, switches, dimmers, thermostats)
+* **Sensor** – devices that report values (e.g. weather, sun, smoke, door/window sensors)
+* **Transmitter** – wall transmitters and remote controls (e.g. key press events)
+* **Scenes** – scenes of the HomePilot can be activated and executed (not with the Start2Smart Bridge)
+
+Additional attributes (e.g. automatic mode, time, sun, dawn, dusk, wind, rain) are created for devices that support them and can be switched from ioBroker.
+
+### Configuration
+| Setting | Description |
+|---|---|
+| IP address or hostname | Address of the HomePilot. If left empty, `homepilot.local` is used. |
+| Port | Only needed if the HomePilot is not reachable on the default port. |
+| Password | Only needed if a password is set on the HomePilot. It is stored encrypted. |
+| Device is Bridge | Activate for a Start2Smart Bridge: scenes and additional device attributes are not read. |
+| Synchronization intervals | Polling intervals in seconds for actuators (default 4), sensors (3), transmitters (1) and scenes (5). `0` deactivates the polling of that type. |
+
+Commands from ioBroker are sent to the HomePilot immediately.
+
+### Connection states
+* `info.connection` – `true` if the HomePilot is reachable
+* `info.lastSuccessfulPoll` – time of the last successful poll
+* `info.failedRequests` – number of request sources whose last request failed
+* `station.UNREACH` – `true` if at least one request failed
+
+### Supported devices
+The list of supported devices can be found in the [documentation (German)](docs/de/doc_homepilot20_de.md).
+If your device is missing, please open an [issue](https://github.com/homecineplexx/ioBroker.homepilot20/issues) with the output of
+`http://<HomePilot-IP>/v4/devices?devtype=Actuator` (or `Sensor` / `Transmitter`) for this device.
+
+:de: [Dokumentation](docs/de/doc_homepilot20_de.md)
 
 ## Support me
 If you like my work, please consider a personal donation  

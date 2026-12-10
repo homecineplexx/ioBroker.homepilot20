@@ -2,7 +2,7 @@
 # ioBroker.homepilot20
 
 ## Gültigkeit
-Dieser Adpter gilt ab der Version 5.0.39 des Rademacher __HomePilot 2 (9496-2)__, __HomePilot 3 (9496-3)__ und __Start2Smart Bridge__.
+Dieser Adapter gilt ab der Version 5.0.39 des Rademacher __HomePilot 2 (9496-2)__, __HomePilot 3 (9496-3)__ und __Start2Smart Bridge__.
 
 ## Beschreibung
 Dieser Adapter verbindet ioBroker mit der Rademacher Homepilot Basistation 9496 (1/2) über TCP/IP, um Rademacher DuoFern Geräte zu steuern, auf Basis der neuen RESTful API. DuoFern sendet übrigens auf 434,5 MHz.
@@ -12,8 +12,7 @@ Bei dieser neuen Version des Homepilot werden folgende Devices unterschieden:
 * Camera
 * Transmitter
 
-Die als Standard eingestellte Dauer bis zur Synchronisierung der Homepilot Daten nach ioBroker beträgt 12s, allerdings nur für die Actuator Devices.
-Für Sensor und Transmitter ist hartkodiert 3s eingestellt. Cameras werden momentan nicht ausgewertet. In die andere Richtung werden Befehle zeitnah ausgeführt. 
+Wie oft die Daten des HomePilot abgefragt werden, ist in den Instanz-Einstellungen getrennt für Aktoren (Standard 4 s), Sensoren (3 s), Transmitter (1 s) und Szenen (5 s) einstellbar. `0` deaktiviert die Abfrage des jeweiligen Typs. Cameras werden momentan nicht ausgewertet. In die andere Richtung werden Befehle sofort ausgeführt.
 
 ### Unterstütze Geräte
 Manche Geräte melden sich am HomePilot mit der Artikelnummer eines baugleichen Geräts an. So melden sich z.B. der RolloTron Schwenkwickler Standard DuoFern Minigurt 2550-UW (14153011) und der RolloTron Basis DuoFern 1200-UW (18234511) als 14234511 an und werden wie dieses Gerät unterstützt.

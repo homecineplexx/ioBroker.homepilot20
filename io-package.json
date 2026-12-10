@@ -109,17 +109,17 @@
       "zh-cn": "Homepilot 2.0"
     },
     "desc": {
-      "en": "Rademacher Homepilot Adapter",
-      "uk": "Rademacher Homepilot Adapter",
-      "de": "Rademacher Homepilot Adapter",
-      "ru": "Rademacher Homepilot Adapter",
-      "pt": "Rademacher Homepilot Adapter",
-      "nl": "Rademacher Homepilot Adapter",
-      "fr": "Rademacher Homepilot Adapter",
-      "it": "Rademacher Homepilot Adapter",
-      "es": "Rademacher Homepilot Adapter",
-      "pl": "Rademacher Homepilot Adapter",
-      "zh-cn": "Rademacher Homepilot Adapter"
+      "en": "Rademacher HomePilot 2/3 and Start2Smart Bridge",
+      "uk": "Rademacher HomePilot 2/3 and Start2Smart Bridge",
+      "de": "Rademacher HomePilot 2/3 und Start2Smart Bridge",
+      "ru": "Rademacher HomePilot 2/3 and Start2Smart Bridge",
+      "pt": "Rademacher HomePilot 2/3 and Start2Smart Bridge",
+      "nl": "Rademacher HomePilot 2/3 and Start2Smart Bridge",
+      "fr": "Rademacher HomePilot 2/3 and Start2Smart Bridge",
+      "it": "Rademacher HomePilot 2/3 and Start2Smart Bridge",
+      "es": "Rademacher HomePilot 2/3 and Start2Smart Bridge",
+      "pl": "Rademacher HomePilot 2/3 and Start2Smart Bridge",
+      "zh-cn": "Rademacher HomePilot 2/3 and Start2Smart Bridge"
     },
     "authors": [
       "Christian Koller-Kink <chris.homecineplexx@gmail.com>"
@@ -145,7 +145,7 @@
     "loglevel": "info",
     "restartAdapters": [],
     "mode": "daemon",
-    "type": "general",
+    "type": "iot-systems",
     "adminUI": {
       "config": "json"
     },
