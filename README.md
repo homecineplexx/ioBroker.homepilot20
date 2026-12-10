@@ -21,7 +21,7 @@ If you like my work, please consider a personal donation
 
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 0.0.78 (2026-12-10)
 * (homecineplexx)  js-controller >= 6.0.11 and admin >= 7.6.20 required now
 * (homecineplexx)  updated dependencies and fixed repository checker findings
 * (homecineplexx)  added GitHub workflow for tests and releases, code formatted with eslint/prettier
@@ -52,7 +52,7 @@ If you like my work, please consider a personal donation
 * (homecineplexx)  adapt request method after Rademacher changed API
 
 ### 0.0.72      (19.04.2025)
-* (homecineplexx)  added new device 14771002 Tür- und Fensterkontakt smart 
+* (homecineplexx)  added new device 14771002 Tür- und Fensterkontakt smart
 
 ### 0.0.71      (30.03.2025)
 * (homecineplexx)  fixed an issue during reading new sensor - part3
@@ -62,7 +62,7 @@ If you like my work, please consider a personal donation
 
 ### 0.0.69      (27.03.2025)
 * (homecineplexx)  fixed an issue during reading new sensor
- 
+
 ### 0.0.68      (11.01.2025)
 * (homecineplexx)  SyncTime is 0 means deactivated sync
 
@@ -112,7 +112,7 @@ If you like my work, please consider a personal donation
 
 ### 0.0.53      (16.06.2024)
 * (homecineplexx) adaption for js-controller 6.x
- 
+
 ### 0.0.51      (22.05.2024)
 * (homecineplexx) added new device DuoFern-Rollladenaktor smart Unterputz 10941001
 
@@ -123,7 +123,7 @@ If you like my work, please consider a personal donation
 * (homecineplexx) added new device DuoFern-RolloTron pure smart Aufputz Minigurt 10251530
 
 ### 0.0.48      (27.11.2023)
-* (homecineplexx) fixing calling unused function for device 
+* (homecineplexx) fixing calling unused function for device
 
 ### 0.0.47      (27.11.2023)
 * (homecineplexx) fixing error from the last commit
@@ -171,13 +171,13 @@ If you like my work, please consider a personal donation
   * RolloTube S-line Zip DuoFern SLDZM 20/16Z
   * RolloTube S-line Zip DuoFern SLDZM 30/16Z
   * RolloTube S-line Zip DuoFern SLDZM 40/16Z
-  * RolloTube S-line Zip DuoFern SLDZM 50/12Z  
+  * RolloTube S-line Zip DuoFern SLDZM 50/12Z
 
 ### 0.0.35      (09.03.2022)
-* (homecineplexx) fixed a problem with slatposition for device 35000662 
+* (homecineplexx) fixed a problem with slatposition for device 35000662
 
 ### 0.0.34      (09.03.2022)
-* (homecineplexx) name in the object-name deleted 
+* (homecineplexx) name in the object-name deleted
 
 ### 0.0.33      (08.03.2022)
 * (homecineplexx) first fix for performance problems
@@ -193,7 +193,6 @@ If you like my work, please consider a personal donation
 2) delete the complete Homepilot20 object tree (all data points)
 3) Upgrade Homepilot20
 4) Start the instance
-
 
 ### 0.0.30
 * (homecineplexx) added slatposition to device 35000662
@@ -240,7 +239,7 @@ If you like my work, please consider a personal donation
 * 23602075 DuoFern-S-Line-Motor-Typ-SLDM-10/16-PZ
 
 ### 0.0.16
-* (homecineplexx) correction of slatposition command (SET_SLAT_POS_CMD) 
+* (homecineplexx) correction of slatposition command (SET_SLAT_POS_CMD)
 
 ### 0.0.15
 * (homecineplexx) bugfix - write permissions for slatposition

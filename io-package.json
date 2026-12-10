@@ -1,394 +1,394 @@
 {
-    "common": {
-        "name": "homepilot20",
-        "version": "0.0.77",
-        "news": {
-            "0.0.77": {
-                "en": "password is now really stored encrypted (existing password is migrated automatically), updated dev dependencies",
-                "de": "Passwort wird jetzt wirklich verschlüsselt gespeichert (bestehendes Passwort wird automatisch migriert), Entwicklungsabhängigkeiten aktualisiert",
-                "ru": "пароль теперь действительно хранится в зашифрованном виде (существующий пароль переносится автоматически), обновлены зависимости для разработки",
-                "pt": "a senha agora é realmente armazenada criptografada (a senha existente é migrada automaticamente), dependências de desenvolvimento atualizadas",
-                "nl": "wachtwoord wordt nu echt versleuteld opgeslagen (bestaand wachtwoord wordt automatisch gemigreerd), ontwikkelafhankelijkheden bijgewerkt",
-                "fr": "le mot de passe est désormais réellement stocké chiffré (le mot de passe existant est migré automatiquement), dépendances de développement mises à jour",
-                "it": "la password ora viene davvero salvata crittografata (la password esistente viene migrata automaticamente), dipendenze di sviluppo aggiornate",
-                "es": "la contraseña ahora se guarda realmente cifrada (la contraseña existente se migra automáticamente), dependencias de desarrollo actualizadas",
-                "pl": "hasło jest teraz naprawdę przechowywane w postaci zaszyfrowanej (istniejące hasło jest migrowane automatycznie), zaktualizowano zależności deweloperskie",
-                "uk": "пароль тепер дійсно зберігається в зашифрованому вигляді (наявний пароль переноситься автоматично), оновлено залежності для розробки",
-                "zh-cn": "密码现在真正以加密方式存储（现有密码会自动迁移），更新了开发依赖"
-            },
-            "0.0.76": {
-                "en": "requires Node.js >= 22.19.0, replaced request and crypto-js, password is stored encrypted (migrated automatically), new connection states, automatic re-login, added device 99999975 Philips Hue RGB Lightbar and additional attributes for 27601565",
-                "de": "Benötigt Node.js >= 22.19.0, request und crypto-js ersetzt, Passwort wird verschlüsselt gespeichert (automatische Migration), neue Verbindungs-Datenpunkte, automatischer Re-Login, neues Gerät 99999975 Philips Hue RGB Lightbar und zusätzliche Attribute für 27601565",
-                "ru": "требуется Node.js >= 22.19.0, заменены request и crypto-js, пароль хранится в зашифрованном виде (автоматическая миграция), новые состояния подключения, автоматический повторный вход, добавлено устройство 99999975 Philips Hue RGB Lightbar и дополнительные атрибуты для 27601565",
-                "pt": "requer Node.js >= 22.19.0, request e crypto-js substituídos, a senha é armazenada criptografada (migrada automaticamente), novos estados de conexão, novo login automático, adicionado o dispositivo 99999975 Philips Hue RGB Lightbar e atributos adicionais para 27601565",
-                "nl": "vereist Node.js >= 22.19.0, request en crypto-js vervangen, wachtwoord wordt versleuteld opgeslagen (automatisch gemigreerd), nieuwe verbindingsstatussen, automatisch opnieuw inloggen, apparaat 99999975 Philips Hue RGB Lightbar en extra attributen voor 27601565 toegevoegd",
-                "fr": "nécessite Node.js >= 22.19.0, request et crypto-js remplacés, le mot de passe est stocké chiffré (migration automatique), nouveaux états de connexion, reconnexion automatique, ajout de l'appareil 99999975 Philips Hue RGB Lightbar et d'attributs supplémentaires pour 27601565",
-                "it": "richiede Node.js >= 22.19.0, sostituiti request e crypto-js, la password viene salvata crittografata (migrazione automatica), nuovi stati di connessione, nuovo login automatico, aggiunto il dispositivo 99999975 Philips Hue RGB Lightbar e attributi aggiuntivi per 27601565",
-                "es": "requiere Node.js >= 22.19.0, se reemplazaron request y crypto-js, la contraseña se guarda cifrada (migración automática), nuevos estados de conexión, reinicio de sesión automático, añadido el dispositivo 99999975 Philips Hue RGB Lightbar y atributos adicionales para 27601565",
-                "pl": "wymaga Node.js >= 22.19.0, zastąpiono request i crypto-js, hasło jest przechowywane w postaci zaszyfrowanej (automatyczna migracja), nowe stany połączenia, automatyczne ponowne logowanie, dodano urządzenie 99999975 Philips Hue RGB Lightbar i dodatkowe atrybuty dla 27601565",
-                "uk": "потрібен Node.js >= 22.19.0, замінено request і crypto-js, пароль зберігається в зашифрованому вигляді (автоматична міграція), нові стани підключення, автоматичний повторний вхід, додано пристрій 99999975 Philips Hue RGB Lightbar і додаткові атрибути для 27601565",
-                "zh-cn": "需要 Node.js >= 22.19.0，替换了 request 和 crypto-js，密码现已加密存储（自动迁移），新增连接状态，自动重新登录，新增设备 99999975 Philips Hue RGB Lightbar 以及 27601565 的附加属性"
-            },
-            "0.0.74": {
-                "en": "adapt Login Request method after Rademacher changed API",
-                "de": "Die Login-Anfragemethode wurde nach der API-Änderung von Rademacher angepasst.",
-                "ru": "Адаптировать метод запроса на вход в систему после изменения API в Rademacher.",
-                "pt": "Adaptar o método de pedido de login após Rademacher alterar a API.",
-                "nl": "De inlogmethode aanpassen nadat Rademacher de API heeft gewijzigd.",
-                "fr": "Adapter la méthode de requête de connexion après la modification de l'API par Rademacher",
-                "it": "Adattare il metodo di richiesta di accesso dopo che Rademacher ha modificato l'API.",
-                "es": "Adaptar el método de solicitud de inicio de sesión después de que Rademacher cambiara la API.",
-                "pl": "dostosuj metodę żądania logowania po zmianie API przez Rademachera",
-                "uk": "адаптовано метод запиту входу після зміни API Rademacher",
-                "zh-cn": "在 Rademacher 更改 API 后，调整登录请求方法"
-            },
-            "0.0.73": {
-                "en": "adapt request method after Rademacher changed API",
-                "de": "Anpassung der Anfragemethode nach Rademachers API-Änderung",
-                "ru": "адаптировать метод запроса после изменения API Rademacher",
-                "pt": "адаптировать метод запроса после изменения API Rademacher",
-                "nl": "De aanvraagmethode aanpassen nadat Rademacher de API heeft gewijzigd.",
-                "fr": "Adaptation de la méthode de requête après la modification de l'API par Rademacher",
-                "it": "Adattare il metodo di richiesta dopo che Rademacher ha modificato l'API.",
-                "es": "Adaptar el método de solicitud después de que Rademacher cambiara la API",
-                "pl": "metoda żądania adaptacji po zmianie API przez Rademachera",
-                "uk": "адаптовано метод запиту після зміни API Rademacher",
-                "zh-cn": "在 Rademacher 更改 API 后，调整请求方法"
-            },
-            "0.0.72": {
-                "en": "added new device 14771002 Tür- und Fensterkontakt smart",
-                "de": "Neues Gerät 14771002 Tür- und Fensterkontakt smart hinzugefügt",
-                "ru": "добавлено новое устройство 14771002 Tür- und Fensterkontakt smart",
-                "pt": "adicionado novo dispositivo 14771002 Tür- und Fensterkontakt smart",
-                "nl": "nieuw apparaat toegevoegd 14771002 Tür- und Fensterkontakt smart",
-                "fr": "ajout d'un nouvel appareil 14771002 Tür- und Fensterkontakt smart",
-                "it": "aggiunto nuovo dispositivo 14771002 Tür- und Fensterkontakt smart",
-                "es": "añadido nuevo dispositivo 14771002 Tür- und Fensterkontakt smart",
-                "pl": "dodano nowe urządzenie 14771002 Tür- und Fensterkontakt smart",
-                "uk": "додано новий пристрій 14771002 Tür- und Fensterkontakt smart",
-                "zh-cn": "添加了新设备 14771002 Tür- und Fensterkontakt smart"
-            },
-            "0.0.71": {
-                "en": "fixed an issue during reading new sensor - part3",
-                "de": "ein Problem beim Lesen neuer Sensoren behoben - Teil3",
-                "ru": "исправлена ​​проблема при считывании нового датчика - часть 3",
-                "pt": "corrigido um problema durante a leitura do novo sensor - parte 3",
-                "nl": "een probleem opgelost tijdens het lezen van een nieuwe sensor - deel 3",
-                "fr": "correction d'un problème lors de la lecture d'un nouveau capteur - partie 3",
-                "it": "risolto un problema durante la lettura del nuovo sensore - parte 3",
-                "es": "Se solucionó un problema durante la lectura del nuevo sensor - parte 3",
-                "pl": "naprawiono problem podczas odczytu nowego czujnika - część 3",
-                "uk": "виправлено помилку під час зчитування нового датчика - частина 3",
-                "zh-cn": "修复了读取新传感器时出现的问题 - 第 3 部分"
-            },
-            "0.0.70": {
-                "en": "fixed an issue during reading new sensor - part2",
-                "de": "ein Problem beim Lesen neuer Sensoren behoben - Teil2",
-                "ru": "исправлена ​​проблема при считывании нового датчика - часть 2",
-                "pt": "corrigido um problema durante a leitura do novo sensor - parte 2",
-                "nl": "een probleem opgelost tijdens het lezen van een nieuwe sensor - deel 2",
-                "fr": "correction d'un problème lors de la lecture d'un nouveau capteur - partie 2",
-                "it": "risolto un problema durante la lettura del nuovo sensore - parte 2",
-                "es": "Se solucionó un problema durante la lectura del nuevo sensor - parte 2",
-                "pl": "naprawiono problem podczas odczytu nowego czujnika - część 2",
-                "uk": "виправлено помилку під час зчитування нового датчика - частина 2",
-                "zh-cn": "修复了读取新传感器时出现的问题 - 第 2 部分"
-            }
-        },
-        "titleLang": {
-            "en": "Homepilot 2.0",
-            "uk": "Homepilot 2.0",
-            "de": "Homepilot 2.0",
-            "ru": "Homepilot 2.0",
-            "pt": "Homepilot 2.0",
-            "nl": "Homepilot 2.0",
-            "fr": "Homepilot 2.0",
-            "it": "Homepilot 2.0",
-            "es": "Homepilot 2.0",
-            "pl": "Homepilot 2.0",
-            "zh-cn": "Homepilot 2.0"
-        },
-        "desc": {
-            "en": "Rademacher Homepilot Adapter",
-            "uk": "Rademacher Homepilot Adapter",
-            "de": "Rademacher Homepilot Adapter",
-            "ru": "Rademacher Homepilot Adapter",
-            "pt": "Rademacher Homepilot Adapter",
-            "nl": "Rademacher Homepilot Adapter",
-            "fr": "Rademacher Homepilot Adapter",
-            "it": "Rademacher Homepilot Adapter",
-            "es": "Rademacher Homepilot Adapter",
-            "pl": "Rademacher Homepilot Adapter",
-            "zh-cn": "Rademacher Homepilot Adapter"
-        },
-        "authors": [
-            "Christian Koller-Kink <chris.homecineplexx@gmail.com>"
-        ],
-        "keywords": [
-            "homepilot",
-            "home automation",
-            "rollo",
-            "rollladen",
-            "rademacher",
-            "homecineplexx"
-        ],
-        "compact": true,
-        "licenseInformation": {
-            "license": "MIT",
-            "type": "free"
-        },
-        "platform": "Javascript/Node.js",
-        "icon": "homepilot.png",
-        "enabled": true,
-        "extIcon": "https://raw.githubusercontent.com/homecineplexx/ioBroker.homepilot20/master/admin/homepilot.png",
-        "readme": "https://github.com/homecineplexx/ioBroker.homepilot20/blob/master/README.md",
-        "loglevel": "info",
-        "restartAdapters": [],
-        "mode": "daemon",
-        "type": "general",
-        "materialize": true,
-        "materializeTab": true,
-        "dependencies": [
-            {
-                "js-controller": ">=6.0.11"
-            }
-        ],
-        "connectionType": "local",
-        "dataSource": "poll",
-        "tier": 2,
-        "globalDependencies": [
-            {
-                "admin": ">=7.6.20"
-            }
-        ]
+  "common": {
+    "name": "homepilot20",
+    "version": "0.0.78",
+    "news": {
+      "0.0.78": {
+        "en": "js-controller >= 6.0.11 and admin >= 7.6.20 required now\nupdated dependencies and fixed repository checker findings\nadded GitHub workflow for tests and releases, code formatted with eslint/prettier\nfixed misleading 'Cannot connect' warning for devices without additional attributes",
+        "de": "js-controller >= 6.0.11 und admin >= 7.6.20 jetzt nötig\nAbhängigkeiten und Repository-Checker-Ergebnisse korrigiert\nGitHub-Workflow für Tests und Releases hinzugefügt, Code mit Eslint/Prettier\nIrreführende Warnung „Keine Verbindung“ für Geräte ohne weitere Attribute behoben",
+        "ru": "Теперь требуются js-контроллер >= 6.0.11 и admin >= 7.6.20\nобновленные зависимости и исправленные результаты проверки репозитория\nдобавлен рабочий процесс GitHub для тестов и релизов, код отформатирован с помощью eslint/prettier\nисправлено вводящее в заблуждение предупреждение «Невозможно подключиться» для устройств без дополнительных атрибутов",
+        "pt": "js-controller >= 6.0.11 e admin >= 7.6.20 agora\ndependências atualizadas e achados fixos do Repository Checker\nadicionou o GitHub para testes e versões, código em eslint/prettier\naviso enganoso de “Não é possível conectar” para dispositivos sem atributos adicionais",
+        "nl": "js-controller >= 6.0.11 en admin >= 7.6.20 is nu vereist\nbijgewerkte afhankelijkheden en bevindingen over de controle van vaste repositories\nGitHub-workflow toegevoegd voor tests en releases, code geformatteerd met eslint/prettier\nmisleidende waarschuwing 'Kan geen verbinding maken' opgelost voor apparaten zonder aanvullende kenmerken",
+        "fr": "js-controller >= 6.0.11 et admin >= 7.6.20 requis\ndépendances mises à jour et résultats corrigés du Depository Checker\najout d'un flux GitHub pour les tests et les sorties, code formaté avec eslint/prettier\ncorrection de l'avertissement « Connexion impossible » pour les appareils sans attributs",
+        "it": "js-controller >= 6.0.11 e admin >= 7.6.20 richiesti ora\ndipendenze aggiornate e risultati fissi del Repository Checker\naggiunto workflow GitHub per test e release, codice in eslint/prettier\nrisolto il falso avviso «Impossibile connettersi» per i dispositivi senza attributi",
+        "es": "Se necesita js-controller >= 6.0.11 y admin >= 7.6.20 ahora\ndependencias actualizadas y hallazgos fijos del comprobador de repositorios\nañadió GitHub Workflow para pruebas y lanzamientos, código formateado con eslint/prettier\ncorregido el engañoso aviso de «No se puede conectar» en dispositivos sin atributos adicionales",
+        "pl": "js-controller > = 6.0.11 i admin >= 7.6.20 wymagane teraz\nzaktualizowane zależności i stałe wyniki sprawdzania repozytorium\ndodano przepływ pracy GitHub dla testów i wersji, kod sformatowany za pomocą eslint/prettier\nnaprawiono wprowadzające w błąd ostrzeżenie „Nie można połączyć” dla urządzeń bez dodatkowych atrybutów",
+        "uk": "js-контролер >= 6.0.11 і адміністратор >= 7.6.20 зараз потрібні\nоновлені залежності та виправлені результати перевірки сховища\nдоданий робочий процес GitHub для тестів і випусків, код відформатований за допомогою eslint/prettier\nвиправлено оманливе попередження «Не вдається підключитися» для пристроїв без додаткових атрибутів",
+        "zh-cn": "现在需要 js-controller >= 6.0.11 且管理员 >= 7.6.20\n更新了依赖项并修复了存储库检查器的发现\n添加了用于测试和发布的 GitHub 工作流程，代码采用 eslint/prettier 格式化\n修复了对没有其他属性的设备发出的误导性 “无法连接” 警告"
+      },
+      "0.0.77": {
+        "en": "password is now really stored encrypted (existing password is migrated automatically), updated dev dependencies",
+        "de": "Passwort wird jetzt wirklich verschlüsselt gespeichert (bestehendes Passwort wird automatisch migriert), Entwicklungsabhängigkeiten aktualisiert",
+        "ru": "пароль теперь действительно хранится в зашифрованном виде (существующий пароль переносится автоматически), обновлены зависимости для разработки",
+        "pt": "a senha agora é realmente armazenada criptografada (a senha existente é migrada automaticamente), dependências de desenvolvimento atualizadas",
+        "nl": "wachtwoord wordt nu echt versleuteld opgeslagen (bestaand wachtwoord wordt automatisch gemigreerd), ontwikkelafhankelijkheden bijgewerkt",
+        "fr": "le mot de passe est désormais réellement stocké chiffré (le mot de passe existant est migré automatiquement), dépendances de développement mises à jour",
+        "it": "la password ora viene davvero salvata crittografata (la password esistente viene migrata automaticamente), dipendenze di sviluppo aggiornate",
+        "es": "la contraseña ahora se guarda realmente cifrada (la contraseña existente se migra automáticamente), dependencias de desarrollo actualizadas",
+        "pl": "hasło jest teraz naprawdę przechowywane w postaci zaszyfrowanej (istniejące hasło jest migrowane automatycznie), zaktualizowano zależności deweloperskie",
+        "uk": "пароль тепер дійсно зберігається в зашифрованому вигляді (наявний пароль переноситься автоматично), оновлено залежності для розробки",
+        "zh-cn": "密码现在真正以加密方式存储（现有密码会自动迁移），更新了开发依赖"
+      },
+      "0.0.76": {
+        "en": "requires Node.js >= 22.19.0, replaced request and crypto-js, password is stored encrypted (migrated automatically), new connection states, automatic re-login, added device 99999975 Philips Hue RGB Lightbar and additional attributes for 27601565",
+        "de": "Benötigt Node.js >= 22.19.0, request und crypto-js ersetzt, Passwort wird verschlüsselt gespeichert (automatische Migration), neue Verbindungs-Datenpunkte, automatischer Re-Login, neues Gerät 99999975 Philips Hue RGB Lightbar und zusätzliche Attribute für 27601565",
+        "ru": "требуется Node.js >= 22.19.0, заменены request и crypto-js, пароль хранится в зашифрованном виде (автоматическая миграция), новые состояния подключения, автоматический повторный вход, добавлено устройство 99999975 Philips Hue RGB Lightbar и дополнительные атрибуты для 27601565",
+        "pt": "requer Node.js >= 22.19.0, request e crypto-js substituídos, a senha é armazenada criptografada (migrada automaticamente), novos estados de conexão, novo login automático, adicionado o dispositivo 99999975 Philips Hue RGB Lightbar e atributos adicionais para 27601565",
+        "nl": "vereist Node.js >= 22.19.0, request en crypto-js vervangen, wachtwoord wordt versleuteld opgeslagen (automatisch gemigreerd), nieuwe verbindingsstatussen, automatisch opnieuw inloggen, apparaat 99999975 Philips Hue RGB Lightbar en extra attributen voor 27601565 toegevoegd",
+        "fr": "nécessite Node.js >= 22.19.0, request et crypto-js remplacés, le mot de passe est stocké chiffré (migration automatique), nouveaux états de connexion, reconnexion automatique, ajout de l'appareil 99999975 Philips Hue RGB Lightbar et d'attributs supplémentaires pour 27601565",
+        "it": "richiede Node.js >= 22.19.0, sostituiti request e crypto-js, la password viene salvata crittografata (migrazione automatica), nuovi stati di connessione, nuovo login automatico, aggiunto il dispositivo 99999975 Philips Hue RGB Lightbar e attributi aggiuntivi per 27601565",
+        "es": "requiere Node.js >= 22.19.0, se reemplazaron request y crypto-js, la contraseña se guarda cifrada (migración automática), nuevos estados de conexión, reinicio de sesión automático, añadido el dispositivo 99999975 Philips Hue RGB Lightbar y atributos adicionales para 27601565",
+        "pl": "wymaga Node.js >= 22.19.0, zastąpiono request i crypto-js, hasło jest przechowywane w postaci zaszyfrowanej (automatyczna migracja), nowe stany połączenia, automatyczne ponowne logowanie, dodano urządzenie 99999975 Philips Hue RGB Lightbar i dodatkowe atrybuty dla 27601565",
+        "uk": "потрібен Node.js >= 22.19.0, замінено request і crypto-js, пароль зберігається в зашифрованому вигляді (автоматична міграція), нові стани підключення, автоматичний повторний вхід, додано пристрій 99999975 Philips Hue RGB Lightbar і додаткові атрибути для 27601565",
+        "zh-cn": "需要 Node.js >= 22.19.0，替换了 request 和 crypto-js，密码现已加密存储（自动迁移），新增连接状态，自动重新登录，新增设备 99999975 Philips Hue RGB Lightbar 以及 27601565 的附加属性"
+      },
+      "0.0.74": {
+        "en": "adapt Login Request method after Rademacher changed API",
+        "de": "Die Login-Anfragemethode wurde nach der API-Änderung von Rademacher angepasst.",
+        "ru": "Адаптировать метод запроса на вход в систему после изменения API в Rademacher.",
+        "pt": "Adaptar o método de pedido de login após Rademacher alterar a API.",
+        "nl": "De inlogmethode aanpassen nadat Rademacher de API heeft gewijzigd.",
+        "fr": "Adapter la méthode de requête de connexion après la modification de l'API par Rademacher",
+        "it": "Adattare il metodo di richiesta di accesso dopo che Rademacher ha modificato l'API.",
+        "es": "Adaptar el método de solicitud de inicio de sesión después de que Rademacher cambiara la API.",
+        "pl": "dostosuj metodę żądania logowania po zmianie API przez Rademachera",
+        "uk": "адаптовано метод запиту входу після зміни API Rademacher",
+        "zh-cn": "在 Rademacher 更改 API 后，调整登录请求方法"
+      },
+      "0.0.73": {
+        "en": "adapt request method after Rademacher changed API",
+        "de": "Anpassung der Anfragemethode nach Rademachers API-Änderung",
+        "ru": "адаптировать метод запроса после изменения API Rademacher",
+        "pt": "адаптировать метод запроса после изменения API Rademacher",
+        "nl": "De aanvraagmethode aanpassen nadat Rademacher de API heeft gewijzigd.",
+        "fr": "Adaptation de la méthode de requête après la modification de l'API par Rademacher",
+        "it": "Adattare il metodo di richiesta dopo che Rademacher ha modificato l'API.",
+        "es": "Adaptar el método de solicitud después de que Rademacher cambiara la API",
+        "pl": "metoda żądania adaptacji po zmianie API przez Rademachera",
+        "uk": "адаптовано метод запиту після зміни API Rademacher",
+        "zh-cn": "在 Rademacher 更改 API 后，调整请求方法"
+      },
+      "0.0.72": {
+        "en": "added new device 14771002 Tür- und Fensterkontakt smart",
+        "de": "Neues Gerät 14771002 Tür- und Fensterkontakt smart hinzugefügt",
+        "ru": "добавлено новое устройство 14771002 Tür- und Fensterkontakt smart",
+        "pt": "adicionado novo dispositivo 14771002 Tür- und Fensterkontakt smart",
+        "nl": "nieuw apparaat toegevoegd 14771002 Tür- und Fensterkontakt smart",
+        "fr": "ajout d'un nouvel appareil 14771002 Tür- und Fensterkontakt smart",
+        "it": "aggiunto nuovo dispositivo 14771002 Tür- und Fensterkontakt smart",
+        "es": "añadido nuevo dispositivo 14771002 Tür- und Fensterkontakt smart",
+        "pl": "dodano nowe urządzenie 14771002 Tür- und Fensterkontakt smart",
+        "uk": "додано новий пристрій 14771002 Tür- und Fensterkontakt smart",
+        "zh-cn": "添加了新设备 14771002 Tür- und Fensterkontakt smart"
+      },
+      "0.0.71": {
+        "en": "fixed an issue during reading new sensor - part3",
+        "de": "ein Problem beim Lesen neuer Sensoren behoben - Teil3",
+        "ru": "исправлена ​​проблема при считывании нового датчика - часть 3",
+        "pt": "corrigido um problema durante a leitura do novo sensor - parte 3",
+        "nl": "een probleem opgelost tijdens het lezen van een nieuwe sensor - deel 3",
+        "fr": "correction d'un problème lors de la lecture d'un nouveau capteur - partie 3",
+        "it": "risolto un problema durante la lettura del nuovo sensore - parte 3",
+        "es": "Se solucionó un problema durante la lectura del nuevo sensor - parte 3",
+        "pl": "naprawiono problem podczas odczytu nowego czujnika - część 3",
+        "uk": "виправлено помилку під час зчитування нового датчика - частина 3",
+        "zh-cn": "修复了读取新传感器时出现的问题 - 第 3 部分"
+      }
     },
-    "encryptedNative": [
-        "password"
-    ],
-    "protectedNative": [
-        "password"
-    ],
-    "native": {
-        "homepilotip": "",
-        "homepilotport": "",
-        "sync_actuators": 4,
-        "sync_sensors": 3,
-        "sync_transmitters": 1,
-        "sync_scenes": 5,
-        "password": ""
+    "titleLang": {
+      "en": "Homepilot 2.0",
+      "uk": "Homepilot 2.0",
+      "de": "Homepilot 2.0",
+      "ru": "Homepilot 2.0",
+      "pt": "Homepilot 2.0",
+      "nl": "Homepilot 2.0",
+      "fr": "Homepilot 2.0",
+      "it": "Homepilot 2.0",
+      "es": "Homepilot 2.0",
+      "pl": "Homepilot 2.0",
+      "zh-cn": "Homepilot 2.0"
     },
-    "objects": [],
-    "instanceObjects": [
-        {
-            "_id": "info.connection",
-            "type": "state",
-            "common": {
-                "name": "Connection status",
-                "type": "boolean",
-                "role": "indicator.connected",
-                "def": false,
-                "read": true,
-                "write": false
-            },
-            "native": {}
-        },
-        {
-            "_id": "info.lastSuccessfulPoll",
-            "type": "state",
-            "common": {
-                "name": "Last successful poll",
-                "type": "number",
-                "role": "value.time",
-                "def": 0,
-                "read": true,
-                "write": false
-            },
-            "native": {}
-        },
-        {
-            "_id": "info.failedRequests",
-            "type": "state",
-            "common": {
-                "name": "Failed request sources",
-                "type": "number",
-                "role": "value",
-                "def": 0,
-                "min": 0,
-                "read": true,
-                "write": false
-            },
-            "native": {}
-        },
-        {
-            "_id": "station",
-            "type": "channel",
-            "common": {
-                "role": "",
-                "name": ""
-            },
-            "native": {}
-        },
-        {
-            "_id": "station.ip",
-            "type": "state",
-            "common": {
-                "name": "homepilot IP",
-                "desc": "homepilot station IP adress",
-                "type": "string",
-                "role": "text.url",
-                "read": true,
-                "write": false
-            },
-            "native": {}
-        },
-        {
-            "_id": "station.UNREACH",
-            "type": "state",
-            "common": {
-                "name": "homepilot not connected",
-                "desc": "is homepilot station unreachable or not",
-                "type": "boolean",
-                "role": "indicator.maintenance.unreach",
-                "def": true,
-                "read": true,
-                "write": false
-            },
-            "native": {}
-        },
-        {
-            "_id": "station.Sync_Sensors_Time",
-            "type": "state",
-            "common": {
-                "name": "Synchronize sensors time",
-                "desc": "Duration of the last sensor synchronization.",
-                "type": "number",
-                "role": "value.interval",
-                "unit": "ms",
-                "read": true,
-                "write": false
-            },
-            "native": {}
-        },
-        {
-            "_id": "Actuator-json",
-            "type": "state",
-            "common": {
-                "name": "homepilot Actuator JSON",
-                "desc": "homepilot JSON response on http://homepilotip/v4/devices?devtype=Actuator",
-                "type": "string",
-                "role": "json",
-                "read": true,
-                "write": false
-            },
-            "native": {}
-        },
-        {
-            "_id": "station.Sync_Actuators_Time",
-            "type": "state",
-            "common": {
-                "name": "Synchronize actuators time",
-                "desc": "Duration of the last actuator synchronization.",
-                "type": "number",
-                "role": "value.interval",
-                "unit": "ms",
-                "read": true,
-                "write": false
-            },
-            "native": {}
-        },
-        {
-            "_id": "station.Sync_Transmitters_Time",
-            "type": "state",
-            "common": {
-                "name": "Synchronize transmitters time",
-                "desc": "Duration of the last transmitter synchronization.",
-                "type": "number",
-                "role": "value.interval",
-                "unit": "ms",
-                "read": true,
-                "write": false
-            },
-            "native": {}
-        },
-        {
-            "_id": "station.Sync_Scenes_Time",
-            "type": "state",
-            "common": {
-                "name": "Synchronize scenes time",
-                "desc": "Duration of the last scene synchronization.",
-                "type": "number",
-                "role": "value.interval",
-                "unit": "ms",
-                "read": true,
-                "write": false
-            },
-            "native": {}
-        },
-        {
-            "_id": "station.Overall_Sync_Time",
-            "type": "state",
-            "common": {
-                "name": "Overall sync time",
-                "desc": "Duration of the last synchronization cycle.",
-                "type": "number",
-                "role": "value.interval",
-                "unit": "ms",
-                "read": true,
-                "write": false
-            },
-            "native": {}
-        },
-        {
-            "_id": "Sensor-json",
-            "type": "state",
-            "common": {
-                "name": "homepilot Sensor JSON",
-                "desc": "homepilot JSON response on http://homepilotip/v4/devices?devtype=Sensor",
-                "type": "string",
-                "role": "json",
-                "read": true,
-                "write": false
-            },
-            "native": {}
-        },
-        {
-            "_id": "Transmitter-json",
-            "type": "state",
-            "common": {
-                "name": "homepilot Transmitter JSON",
-                "desc": "homepilot JSON response on http://homepilotip/v4/devices?devtype=Transmitter",
-                "type": "string",
-                "role": "json",
-                "read": true,
-                "write": false
-            },
-            "native": {}
-        },
-        {
-            "_id": "Camera-json",
-            "type": "state",
-            "common": {
-                "name": "homepilot Camera JSON",
-                "desc": "homepilot JSON response on http://homepilotip/v4/devices?devtype=Camera",
-                "type": "string",
-                "role": "json",
-                "read": true,
-                "write": false
-            },
-            "native": {}
-        },
-        {
-            "_id": "Scene-json",
-            "type": "state",
-            "common": {
-                "name": "homepilot Scene JSON",
-                "desc": "homepilot JSON response on http://homepilotip/v4/scene",
-                "type": "string",
-                "role": "json",
-                "read": true,
-                "write": false
-            },
-            "native": {}
-        }
+    "desc": {
+      "en": "Rademacher Homepilot Adapter",
+      "uk": "Rademacher Homepilot Adapter",
+      "de": "Rademacher Homepilot Adapter",
+      "ru": "Rademacher Homepilot Adapter",
+      "pt": "Rademacher Homepilot Adapter",
+      "nl": "Rademacher Homepilot Adapter",
+      "fr": "Rademacher Homepilot Adapter",
+      "it": "Rademacher Homepilot Adapter",
+      "es": "Rademacher Homepilot Adapter",
+      "pl": "Rademacher Homepilot Adapter",
+      "zh-cn": "Rademacher Homepilot Adapter"
+    },
+    "authors": [
+      "Christian Koller-Kink <chris.homecineplexx@gmail.com>"
+    ],
+    "keywords": [
+      "homepilot",
+      "home automation",
+      "rollo",
+      "rollladen",
+      "rademacher",
+      "homecineplexx"
+    ],
+    "compact": true,
+    "licenseInformation": {
+      "license": "MIT",
+      "type": "free"
+    },
+    "platform": "Javascript/Node.js",
+    "icon": "homepilot.png",
+    "enabled": true,
+    "extIcon": "https://raw.githubusercontent.com/homecineplexx/ioBroker.homepilot20/master/admin/homepilot.png",
+    "readme": "https://github.com/homecineplexx/ioBroker.homepilot20/blob/master/README.md",
+    "loglevel": "info",
+    "restartAdapters": [],
+    "mode": "daemon",
+    "type": "general",
+    "materialize": true,
+    "materializeTab": true,
+    "dependencies": [
+      {
+        "js-controller": ">=6.0.11"
+      }
+    ],
+    "connectionType": "local",
+    "dataSource": "poll",
+    "tier": 2,
+    "globalDependencies": [
+      {
+        "admin": ">=7.6.20"
+      }
     ]
+  },
+  "encryptedNative": [
+    "password"
+  ],
+  "protectedNative": [
+    "password"
+  ],
+  "native": {
+    "homepilotip": "",
+    "homepilotport": "",
+    "sync_actuators": 4,
+    "sync_sensors": 3,
+    "sync_transmitters": 1,
+    "sync_scenes": 5,
+    "password": ""
+  },
+  "objects": [],
+  "instanceObjects": [
+    {
+      "_id": "info.connection",
+      "type": "state",
+      "common": {
+        "name": "Connection status",
+        "type": "boolean",
+        "role": "indicator.connected",
+        "def": false,
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "info.lastSuccessfulPoll",
+      "type": "state",
+      "common": {
+        "name": "Last successful poll",
+        "type": "number",
+        "role": "value.time",
+        "def": 0,
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "info.failedRequests",
+      "type": "state",
+      "common": {
+        "name": "Failed request sources",
+        "type": "number",
+        "role": "value",
+        "def": 0,
+        "min": 0,
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "station",
+      "type": "channel",
+      "common": {
+        "role": "",
+        "name": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "station.ip",
+      "type": "state",
+      "common": {
+        "name": "homepilot IP",
+        "desc": "homepilot station IP adress",
+        "type": "string",
+        "role": "text.url",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "station.UNREACH",
+      "type": "state",
+      "common": {
+        "name": "homepilot not connected",
+        "desc": "is homepilot station unreachable or not",
+        "type": "boolean",
+        "role": "indicator.maintenance.unreach",
+        "def": true,
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "station.Sync_Sensors_Time",
+      "type": "state",
+      "common": {
+        "name": "Synchronize sensors time",
+        "desc": "Duration of the last sensor synchronization.",
+        "type": "number",
+        "role": "value.interval",
+        "unit": "ms",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "Actuator-json",
+      "type": "state",
+      "common": {
+        "name": "homepilot Actuator JSON",
+        "desc": "homepilot JSON response on http://homepilotip/v4/devices?devtype=Actuator",
+        "type": "string",
+        "role": "json",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "station.Sync_Actuators_Time",
+      "type": "state",
+      "common": {
+        "name": "Synchronize actuators time",
+        "desc": "Duration of the last actuator synchronization.",
+        "type": "number",
+        "role": "value.interval",
+        "unit": "ms",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "station.Sync_Transmitters_Time",
+      "type": "state",
+      "common": {
+        "name": "Synchronize transmitters time",
+        "desc": "Duration of the last transmitter synchronization.",
+        "type": "number",
+        "role": "value.interval",
+        "unit": "ms",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "station.Sync_Scenes_Time",
+      "type": "state",
+      "common": {
+        "name": "Synchronize scenes time",
+        "desc": "Duration of the last scene synchronization.",
+        "type": "number",
+        "role": "value.interval",
+        "unit": "ms",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "station.Overall_Sync_Time",
+      "type": "state",
+      "common": {
+        "name": "Overall sync time",
+        "desc": "Duration of the last synchronization cycle.",
+        "type": "number",
+        "role": "value.interval",
+        "unit": "ms",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "Sensor-json",
+      "type": "state",
+      "common": {
+        "name": "homepilot Sensor JSON",
+        "desc": "homepilot JSON response on http://homepilotip/v4/devices?devtype=Sensor",
+        "type": "string",
+        "role": "json",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "Transmitter-json",
+      "type": "state",
+      "common": {
+        "name": "homepilot Transmitter JSON",
+        "desc": "homepilot JSON response on http://homepilotip/v4/devices?devtype=Transmitter",
+        "type": "string",
+        "role": "json",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "Camera-json",
+      "type": "state",
+      "common": {
+        "name": "homepilot Camera JSON",
+        "desc": "homepilot JSON response on http://homepilotip/v4/devices?devtype=Camera",
+        "type": "string",
+        "role": "json",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "Scene-json",
+      "type": "state",
+      "common": {
+        "name": "homepilot Scene JSON",
+        "desc": "homepilot JSON response on http://homepilotip/v4/scene",
+        "type": "string",
+        "role": "json",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    }
+  ]
 }
