@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "homepilot20",
-    "version": "0.0.78",
+    "version": "0.0.79",
     "news": {
+      "0.0.79": {
+        "en": "all requests send a User-Agent header, empty Cookie header is no longer sent (#92)\nnew admin configuration page (jsonConfig) instead of the old materialize page\nadded new device 16901001 HomePilot Garagentorantrieb premium smart (#97)\nadded new device 10771001 HomePilot Wettersensor smart (#81)",
+        "de": "Alle Anfragen senden einen User-Agent-Header, kein leerer Cookie mehr (#92)\nneue Admin-Konfigurationsseite (JsonConfig) statt der alten Materialize Page\nneues Gerät hinzugefügt 16901001 HomePilot Garagentorantrieb Premium Smart (#97)\nNeues Gerät hinzugefügt 10771001 HomePilot Wettersensor smart (#81)",
+        "ru": "все запросы отправляют заголовок User-Agent, пустой заголовок Cookie больше не отправляется (#92)\nновая страница конфигурации администратора (JSONConfig) вместо старой страницы материализации\nдобавлено новое устройство 16901001 HomePilot Garagentorantrieb премиум класса smart (#97)\nдобавлено новое устройство 10771001 Интеллектуальный датчик влажности HomePilot (#81)",
+        "pt": "todas as solicitações enviam um cabeçalho User-Agent, vazio Cookie (#92)\nnova página de configuração admin (JSONConfig) em vez da antiga materialize\nadicionou um novo aparelho 16901001 HomePilot Garagentorantrieb premium smart (#97)\nadicionou um novo aparelho 10771001 HomePilot Wettersensor smart (#81)",
+        "nl": "alle aanvragen sturen een User-Agent-header, een lege cookie-header wordt niet langer verzonden (#92)\nnieuwe configuratiepagina voor beheerders (JSONConfig) in plaats van de oude materialisatiepagina\nnieuw apparaat 16901001 HomePilot Garagentorantrieb premium smart toegevoegd (#97)\nnieuw apparaat 10771001 HomePilot Wettersensor smart toegevoegd (#81)",
+        "fr": "toutes les demandes envoient un en-tête User-Agent, aucun en-tête Cookie vide (#92)\nnouvelle page d'administration (JSONConfig) au lieu de l'ancienne page Materialize\na ajouté un appareil 16901001 HomePilot Garagentorantrieb premium smart (#97)\na ajouté un appareil 10771001 HomePilot Wettersensor smart (#81)",
+        "it": "tutte le richieste inviano un header User-Agent vuoto non è più inviato (#92)\nnuova pagina di configurazione admin (JSONConfig) invece della vecchia\naggiunto 16901001 HomePilot Garagentorantrieb premium smart (#97)\naggiunto 10771001 HomePilot Wettersensor smart (#81)",
+        "es": "todas las solicitudes envían un encabezado User-Agent, ya no se envía vacío (#92)\nnueva página de configuración administrativa (JsonConfig) en lugar de la antigua\nnuevo dispositivo 16901001 HomePilot Garagentorantrieb premium smart (#97)\nañadió un nuevo dispositivo 10771001 HomePilot Wettersensor smart (#81)",
+        "pl": "wszystkie żądania wysyłają nagłówek User-Agent, pusty nagłówek Cookie nie jest już wysyłany (#92)\nnowa strona konfiguracji administratora (JSONConfig) zamiast starej strony materializacji\ndodano nowe urządzenie 16901001 HomePilot Garagentorantrieb premium smart (#97)\ndodano nowe urządzenie 10771001 HomePilot Wettersensor smart (#81)",
+        "uk": "всі запити надсилають заголовок User-Agent, порожній заголовок Cookie більше не надсилається (#92)\nнова сторінка конфігурації адміністратора (JSONConfig) замість старої сторінки матеріалізації\nдоданий новий пристрій 16901001 HomePilot Garagentorantrieb преміум смарт (#97)\nдоданий новий пристрій 10771001 HomePilot Датчик води смарт (#81)",
+        "zh-cn": "所有请求都发送用户代理标头，不再发送空的 Cookie 标头 (#92)\n新的管理配置页面 (JsonConfig) 而不是旧的具体化页面\n添加了新设备 16901001 HomePilot Garagentorantrieb 高级智能设备 (#97)\n添加了新设备 10771001 HomePilot Wettersensor smart (#81)"
+      },
       "0.0.78": {
         "en": "js-controller >= 6.0.11 and admin >= 7.6.20 required now\nupdated dependencies and fixed repository checker findings\nadded GitHub workflow for tests and releases, code formatted with eslint/prettier\nfixed misleading 'Cannot connect' warning for devices without additional attributes",
         "de": "js-controller >= 6.0.11 und admin >= 7.6.20 jetzt nötig\nAbhängigkeiten und Repository-Checker-Ergebnisse korrigiert\nGitHub-Workflow für Tests und Releases hinzugefügt, Code mit Eslint/Prettier\nIrreführende Warnung „Keine Verbindung“ für Geräte ohne weitere Attribute behoben",
@@ -80,19 +93,6 @@
         "pl": "dodano nowe urządzenie 14771002 Tür- und Fensterkontakt smart",
         "uk": "додано новий пристрій 14771002 Tür- und Fensterkontakt smart",
         "zh-cn": "添加了新设备 14771002 Tür- und Fensterkontakt smart"
-      },
-      "0.0.71": {
-        "en": "fixed an issue during reading new sensor - part3",
-        "de": "ein Problem beim Lesen neuer Sensoren behoben - Teil3",
-        "ru": "исправлена ​​проблема при считывании нового датчика - часть 3",
-        "pt": "corrigido um problema durante a leitura do novo sensor - parte 3",
-        "nl": "een probleem opgelost tijdens het lezen van een nieuwe sensor - deel 3",
-        "fr": "correction d'un problème lors de la lecture d'un nouveau capteur - partie 3",
-        "it": "risolto un problema durante la lettura del nuovo sensore - parte 3",
-        "es": "Se solucionó un problema durante la lectura del nuevo sensor - parte 3",
-        "pl": "naprawiono problem podczas odczytu nowego czujnika - część 3",
-        "uk": "виправлено помилку під час зчитування нового датчика - частина 3",
-        "zh-cn": "修复了读取新传感器时出现的问题 - 第 3 部分"
       }
     },
     "titleLang": {

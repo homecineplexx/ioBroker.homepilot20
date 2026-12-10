@@ -1,4 +1,18 @@
 # Older changes
+## 0.0.74      (02.04.2026)
+* (homecineplexx)  adapt Login Request method after Rademacher changed API
+
+## 0.0.73      (02.04.2026)
+* (homecineplexx)  adapt request method after Rademacher changed API
+
+## 0.0.72      (19.04.2025)
+* (homecineplexx)  added new device 14771002 Tür- und Fensterkontakt smart
+
+## 0.0.71      (30.03.2025)
+* (homecineplexx)  fixed an issue during reading new sensor - part3
+
+## 0.0.70      (30.03.2025)
+* (homecineplexx)  fixed an issue during reading new sensor - part2
 
 ## 0.0.69      (27.03.2025)
 * (homecineplexx)  fixed an issue during reading new sensor

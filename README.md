@@ -21,7 +21,7 @@ If you like my work, please consider a personal donation
 
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 0.0.79 (2026-12-10)
 * (homecineplexx)  all requests send a User-Agent header, empty Cookie header is no longer sent (#92)
 * (homecineplexx)  new admin configuration page (jsonConfig) instead of the old materialize page
 * (homecineplexx)  added new device 16901001 HomePilot Garagentorantrieb premium smart (#97)
@@ -51,23 +51,7 @@ If you like my work, please consider a personal donation
 ### 0.0.75      (24.11.2026)
 * (homecineplexx)  added new device 10502001 HomePilot Zeitschaltuhr premium smart
 
-### 0.0.74      (02.04.2026)
-* (homecineplexx)  adapt Login Request method after Rademacher changed API
-
-### 0.0.73      (02.04.2026)
-* (homecineplexx)  adapt request method after Rademacher changed API
-
-### 0.0.72      (19.04.2025)
-* (homecineplexx)  added new device 14771002 Tür- und Fensterkontakt smart
-
-### 0.0.71      (30.03.2025)
-* (homecineplexx)  fixed an issue during reading new sensor - part3
-
-### 0.0.70      (30.03.2025)
-* (homecineplexx)  fixed an issue during reading new sensor - part2
-
 Older changes can be found in [CHANGELOG_OLD.md](CHANGELOG_OLD.md)
-
 
 ## License
 MIT License
