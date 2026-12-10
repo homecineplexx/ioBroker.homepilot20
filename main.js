@@ -37,6 +37,7 @@ var additionalSensorSettings = [];
 var additionalTransmitterSettings = [];
 var callMainInterval = null;
 var connectionStatus = new Map();
+var lastJsonStates = new Map();
 
 const REQUEST_TIMEOUT = 10000;
 const AUTH_RETRY_DELAY = 60000; // wait at least 60s after a failed login before trying again
@@ -569,40 +570,51 @@ async function main() {
             }
             isRunning = true;
             counter++;
-            await Measure('station.Overall_Sync_Time', async () => {
-                if (sync_sensors > 0) {
-                    if (counter % sync_sensors === 0) {
-                        adapter.log.debug('reading homepilot sensor JSON ...');
-                        await Measure('station.Sync_Sensors_Time', async () => {
-                            await readSensor(`http://${ip}/v4/devices?devtype=Sensor`);
-                        });
-                    }
+            const overallStart = performance.now();
+            let polled = false;
+            if (sync_sensors > 0) {
+                if (counter % sync_sensors === 0) {
+                    adapter.log.debug('reading homepilot sensor JSON ...');
+                    polled = true;
+                    await Measure('station.Sync_Sensors_Time', async () => {
+                        await readSensor(`http://${ip}/v4/devices?devtype=Sensor`);
+                    });
                 }
-                if (sync_transmitters > 0) {
-                    if (counter % sync_transmitters === 0) {
-                        adapter.log.debug('reading homepilot transmitter JSON ...');
-                        await Measure('station.Sync_Transmitters_Time', async () => {
-                            await readTransmitter(`http://${ip}/v4/devices?devtype=Transmitter`);
-                        });
-                    }
+            }
+            if (sync_transmitters > 0) {
+                if (counter % sync_transmitters === 0) {
+                    adapter.log.debug('reading homepilot transmitter JSON ...');
+                    polled = true;
+                    await Measure('station.Sync_Transmitters_Time', async () => {
+                        await readTransmitter(`http://${ip}/v4/devices?devtype=Transmitter`);
+                    });
                 }
-                if (sync_scenes > 0) {
-                    if (counter % sync_scenes === 0) {
-                        adapter.log.debug('reading homepilot scenes JSON ...');
-                        await Measure('station.Sync_Scenes_Time', async () => {
-                            await readScenes(`http://${ip}/v4/scenes`);
-                        });
-                    }
+            }
+            if (sync_scenes > 0) {
+                if (counter % sync_scenes === 0) {
+                    adapter.log.debug('reading homepilot scenes JSON ...');
+                    polled = true;
+                    await Measure('station.Sync_Scenes_Time', async () => {
+                        await readScenes(`http://${ip}/v4/scenes`);
+                    });
                 }
-                if (sync_actuators > 0) {
-                    if (counter % sync_actuators === 0) {
-                        adapter.log.debug('reading homepilot actuator JSON ...');
-                        await Measure('station.Sync_Actuators_Time', async () => {
-                            await readActuator(`http://${ip}/v4/devices?devtype=Actuator`);
-                        });
-                    }
+            }
+            if (sync_actuators > 0) {
+                if (counter % sync_actuators === 0) {
+                    adapter.log.debug('reading homepilot actuator JSON ...');
+                    polled = true;
+                    await Measure('station.Sync_Actuators_Time', async () => {
+                        await readActuator(`http://${ip}/v4/devices?devtype=Actuator`);
+                    });
                 }
-            });
+            }
+            // only write the overall duration if something was requested in this cycle (#80)
+            if (polled) {
+                adapter.setState('station.Overall_Sync_Time', {
+                    val: performance.now() - overallStart,
+                    ack: true,
+                });
+            }
             if (counter > 3000) {
                 counter = 0;
             }
@@ -729,10 +741,7 @@ async function readActuator(link) {
                 result = JSON.parse(response.body);
                 var data = JSON.stringify(result, null, 2);
                 adapter.log.debug(`Homepilot actuator data: ${data}`);
-                adapter.setState('Actuator-json', {
-                    val: data,
-                    ack: true,
-                });
+                setJsonState('Actuator-json', data);
             } catch (e) {
                 adapter.log.warn(`Parse Error Actuator: ${e}`);
                 unreach = true;
@@ -780,10 +789,7 @@ async function readSensor(link) {
                 result = JSON.parse(response.body);
                 var data = JSON.stringify(result, null, 2);
                 adapter.log.debug(`Homepilot sensor data: ${data}`);
-                adapter.setState('Sensor-json', {
-                    val: data,
-                    ack: true,
-                });
+                setJsonState('Sensor-json', data);
             } catch (e) {
                 adapter.log.warn(`Parse Error 2: ${e}`);
                 unreach = true;
@@ -828,10 +834,7 @@ async function readTransmitter(link) {
                 result = JSON.parse(response.body);
                 var data = JSON.stringify(result, null, 2);
                 adapter.log.debug(`Homepilot transmitter data: ${data}`);
-                adapter.setState('Transmitter-json', {
-                    val: data,
-                    ack: true,
-                });
+                setJsonState('Transmitter-json', data);
             } catch (e) {
                 adapter.log.warn(`Parse Error Transmitter: ${e}`);
                 unreach = true;
@@ -877,10 +880,7 @@ async function readScenes(link) {
                 result = JSON.parse(response.body);
                 var data = JSON.stringify(result, null, 2);
                 adapter.log.debug(`Homepilot scene data: ${data}`);
-                adapter.setState('Scene-json', {
-                    val: data,
-                    ack: true,
-                });
+                setJsonState('Scene-json', data);
             } catch (e) {
                 adapter.log.warn(`Parse Error Scenes: ${e}`);
                 unreach = true;
@@ -4708,6 +4708,25 @@ async function doAttribute(did, path, name, value, role, description, changeable
     }
 
     setCorrectState(path, name, value, hashMapName);
+}
+
+/**
+ * Write the raw HomePilot JSON of a request only when it changed since the last poll.
+ * The JSON is polled every few seconds and usually identical, so this avoids
+ * unnecessary state writes (see issue #80).
+ *
+ * @param {string} stateId id of the json state, e.g. 'Actuator-json'
+ * @param {string} data formatted JSON text
+ */
+function setJsonState(stateId, data) {
+    if (lastJsonStates.get(stateId) === data) {
+        return;
+    }
+    lastJsonStates.set(stateId, data);
+    adapter.setState(stateId, {
+        val: data,
+        ack: true,
+    });
 }
 
 async function setCorrectState(path, name, value, hashMapName) {
