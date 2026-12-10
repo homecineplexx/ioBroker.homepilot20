@@ -16,6 +16,8 @@ Die als Standard eingestellte Dauer bis zur Synchronisierung der Homepilot Daten
 Für Sensor und Transmitter ist hartkodiert 3s eingestellt. Cameras werden momentan nicht ausgewertet. In die andere Richtung werden Befehle zeitnah ausgeführt. 
 
 ### Unterstütze Geräte
+Manche Geräte melden sich am HomePilot mit der Artikelnummer eines baugleichen Geräts an. So melden sich z.B. der RolloTron Schwenkwickler Standard DuoFern Minigurt 2550-UW (14153011) und der RolloTron Basis DuoFern 1200-UW (18234511) als 14234511 an und werden wie dieses Gerät unterstützt.
+
 | ArtikelNummer | Produktname                                  | Notiz                      |  Datenpunkt            |   Type  |   Bereich            |   Werte    |
 |:-------------:|:--------------------------------------------:|:--------------------------:|:----------------------:|:-------:|:--------------------:|:----------:|
 |   32160211    |  DuoFern Wandtaster                          |                            | state                  |  9494   | Transmitter          |            |
@@ -30,7 +32,7 @@ Für Sensor und Transmitter ist hartkodiert 3s eingestellt. Cameras werden momen
 |   32501972    |  DuoFern Mehrfachwandtaster 230V             |                            | switch/text            |  9494-2 | Actuator/Transmitter | true/false |
 |   32501772    |  DuoFern Bewegungsmelder                     |                            | switch/text            |  9484   | Actuator/Sensor      | true/false |
 |   35000864    |  DuoFern Connect Aktor                       |                            | level.blind            |  9477   | Actuator             | 0 - 100 %  |
-|   14234511    |  DuoFern RolloTron Standard 1400/1405/1440   |                            | level.blind            |         | Actuator             | 0 - 100 %  |
+|   14234511    |  DuoFern RolloTron Standard 1400/1405/1440   | auch 14153011, 18234511    | level.blind            |         | Actuator             | 0 - 100 %  |
 |   10142345    |  Gurtwickler RolloTron classic smart         |                            | level.blind            |         | Actuator             | 0 - 100 %  |
 |   35000662    |  DuoFern Rohrmotor Aktor                     |                            | level.blind            |  9471   | Actuator             | 0 - 100 %  |
 |   31500162    |  DuoFern Rohrmotorsteuerung                  |                            | level.blind            |         | Actuator             | 0 - 100 %  |
