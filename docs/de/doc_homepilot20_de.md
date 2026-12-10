@@ -41,12 +41,14 @@ Für Sensor und Transmitter ist hartkodiert 3s eingestellt. Cameras werden momen
 |   36500572    |  Duofern Troll Comfort                       |                            | level.blind            |  5665   | Actuator             | 0 - 100 %  |
 |   10502001    |  HomePilot Zeitschaltuhr premium smart       |                            | level.blind            |         | Actuator             | 0 - 100 %  |
 |   45059071    |  RolloPort-SX5-DuoFern-RP-SX5DF-900N-3       |                            | level.blind            |         | Actuator             | 0 - 100 %  |
+|   16901001    |  HomePilot Garagentorantrieb premium smart   |                            | level.blind            |         | Actuator             | 0 - 100 %  |
 |   23602075    |  DuoFern-S-Line-Motor-Typ-SLDM-10/16-PZ      |                            | level.blind            |         | Actuator             | 0 - 100 %  |
 |   23783076    |  RolloTube S-line Sun DuoFern SLDSM 30/16PZ  |                            | level.blind            |         | Actuator             | 0 - 100 %  |
 |   23784076    |  RolloTube S-line Sun DuoFern SLDSM 40/16PZ  |                            | level.blind            |         | Actuator             | 0 - 100 %  |
 |   23782076    |  RolloTube S-line Sun DuoFern SLDSM 50/12PZ  |                            | level.blind            |         | Actuator             | 0 - 100 %  |
 |   23785076    |  RolloTube S-line Sun DuoFern SLDSM 50/12PZ  |                            | level.blind            |         | Actuator             | 0 - 100 %  |
 |   32000064    |  DuoFern Umweltsensor                        |                            | level.blind/text       |  5665   | Actuator/Sensor      | 0 - 100 %  |
+|   10771001    |  HomePilot Wettersensor smart                |                            | level.blind/text       |         | Actuator/Sensor      | 0 - 100 %  |
 |   35003064    |  DuoFern Heizkörperstellantrieb              |                            | level.temperature      |  9433   | Actuator             | 4 - 28°C   |
 |   32501812    |  DuoFern Raumthermostat                      |                            | level.temperature/text |  9485   | Actuator/Sensor      | 4 - 40°C   |
 |   99999980    |  Philips Hue Bridge                          |                            | text                   |         | Actuator             |            |

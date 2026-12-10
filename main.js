@@ -244,11 +244,13 @@ async function controlHomepilot(id, input) {
             deviceNumberId == '36500172' /*DuoFern-TrollBasis-5615*/ ||
             deviceNumberId == '27601565' /*DuoFern-Rohrmotor*/ ||
             deviceNumberId == '45059071' /*RolloPort-SX5-DuoFern-RP-SX5DF-900N-3*/ ||
+            deviceNumberId == '16901001' /*HomePilot-Garagentorantrieb-premium-smart*/ ||
             deviceNumberId == '35000462' /*DuoFern-Universal-Dimmaktor*/ ||
             deviceNumberId == '35140462' /*DuoFern-UniversalDimmer-9476*/ ||
             deviceNumberId == '36500572' /*Duofern-Troll-Comfort-5665*/ ||
             deviceNumberId == '10502001' /*HomePilot-Zeitschaltuhr-premium-smart*/ ||
             deviceNumberId == '32000064' /*DuoFern-Umweltsensor*/ ||
+            deviceNumberId == '10771001' /*Wettersensor-smart*/ ||
             deviceNumberId == '16234511' /*DuoFern-RolloTron-Comfort-1800/1805/1840*/ ||
             deviceNumberId == '10182345' /*DuoFern-RolloTron premium smart*/ ||
             deviceNumberId == '10122345' /*DuoFern-RolloTron pure smart*/ ||
@@ -1097,6 +1099,11 @@ function calculatePath(result, type) {
             deviceRole = 'level.blind';
             break;
 
+        case '16901001':
+            deviceType = 'HomePilot-Garagentorantrieb-premium-smart';
+            deviceRole = 'level.blind';
+            break;
+
         case '36500572':
             deviceType = 'DuoFern-Troll-Comfort-5665';
             deviceRole = 'level.blind';
@@ -1109,6 +1116,15 @@ function calculatePath(result, type) {
 
         case '32000064':
             deviceType = 'DuoFern-Umweltsensor-9475';
+            deviceRole = 'level.blind';
+
+            if (type == 'Actuator' && !isBridge) {
+                additionalDeviceSettings.push(deviceId);
+            }
+            break;
+
+        case '10771001':
+            deviceType = 'Wettersensor-smart';
             deviceRole = 'level.blind';
 
             if (type == 'Actuator' && !isBridge) {
@@ -1999,7 +2015,7 @@ function createSensorStates(result, type) {
             });
         }
 
-        if (deviceNumber == '32000064' /*DuoFern-Umweltsensor*/) {
+        if (deviceNumber == '32000064' /*DuoFern-Umweltsensor*/ || deviceNumber == '10771001' /*Wettersensor-smart*/) {
             adapter.setObjectNotExists(`${path}.sun_brightness`, {
                 type: 'state',
                 common: {
@@ -2087,6 +2103,7 @@ function createSensorStates(result, type) {
             deviceNumber == '36500572' /*Duofern-Troll-Comfort-5665*/ ||
             deviceNumber == '10502001' /*HomePilot-Zeitschaltuhr-premium-smart*/ ||
             deviceNumber == '32000064' /*DuoFern-Umweltsensor*/ ||
+            deviceNumber == '10771001' /*Wettersensor-smart*/ ||
             deviceNumber == '32000069' /*DuoFern-Sonnensensor-9478*/ ||
             deviceNumber == '32210069' /*DuoFern-Sonnensensor-9478-1*/ ||
             deviceNumber == '10771003' /*Sonnensensor-smart*/ ||
@@ -2150,6 +2167,7 @@ function createSensorStates(result, type) {
         if (
             deviceNumber == '32501812' /*DuoFern-Raumthermostat*/ ||
             deviceNumber == '32000064' /*DuoFern-Umweltsensor*/ ||
+            deviceNumber == '10771001' /*Wettersensor-smart*/ ||
             deviceNumber == '13501001' /*Thermostat premium smart-13501001*/
         ) {
             adapter.setObjectNotExists(`${path}.temperature_primary`, {
@@ -2578,7 +2596,7 @@ function writeSensorStates(result, type) {
             setCorrectState(path, '.movement_detected', result.readings.movement_detected, `${result.did}-${type}`);
         }
 
-        if (deviceNumber == '32000064' /*DuoFern-Umweltsensor*/) {
+        if (deviceNumber == '32000064' /*DuoFern-Umweltsensor*/ || deviceNumber == '10771001' /*Wettersensor-smart*/) {
             setCorrectState(path, '.sun_brightness', result.readings.sun_brightness, `${result.did}-${type}`);
             setCorrectState(path, '.sun_direction', result.readings.sun_direction, `${result.did}-${type}`);
             setCorrectState(path, '.sun_elevation', result.readings.sun_elevation, `${result.did}-${type}`);
@@ -2594,6 +2612,7 @@ function writeSensorStates(result, type) {
             deviceNumber == '36500572' /*Duofern-Troll-Comfort-5665*/ ||
             deviceNumber == '10502001' /*HomePilot-Zeitschaltuhr-premium-smart*/ ||
             deviceNumber == '32000064' /*DuoFern-Umweltsensor*/ ||
+            deviceNumber == '10771001' /*Wettersensor-smart*/ ||
             deviceNumber == '32000069' /*DuoFern-Sonnensensor-9478*/ ||
             deviceNumber == '32210069' /*DuoFern-Sonnensensor-9478-1*/ ||
             deviceNumber == '10771003' /*Sonnensensor-smart*/ ||
@@ -2621,7 +2640,8 @@ function writeSensorStates(result, type) {
         if (
             deviceNumber == '32501812' /*DuoFern-Raumthermostat*/ ||
             deviceNumber == '13501001' /*Thermostat premium smart-13501001*/ ||
-            deviceNumber == '32000064' /*DuoFern-Umweltsensor*/
+            deviceNumber == '32000064' /*DuoFern-Umweltsensor*/ ||
+            deviceNumber == '10771001' /*Wettersensor-smart*/
         ) {
             setCorrectState(path, '.temperature_primary', result.readings.temperature_primary, `${result.did}-${type}`);
         }
@@ -3310,6 +3330,7 @@ async function doAdditional(toDoList, type) {
                                         break;
 
                                     case '32000064' /*DuoFern-Umweltsensor-9475*/:
+                                    case '10771001' /*Wettersensor-smart*/:
                                         searchElement = elementJSON.capabilities.filter(
                                             x => x.name === 'AUTO_MODE_CFG',
                                         );
