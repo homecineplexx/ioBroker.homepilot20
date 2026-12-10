@@ -23,6 +23,7 @@ If you like my work, please consider a personal donation
 ## Changelog
 ### **WORK IN PROGRESS**
 * (homecineplexx)  all requests send a User-Agent header, empty Cookie header is no longer sent (#92)
+* (homecineplexx)  new admin configuration page (jsonConfig) instead of the old materialize page
 
 ### 0.0.78 (2026-12-10)
 * (homecineplexx)  js-controller >= 6.0.11 and admin >= 7.6.20 required now

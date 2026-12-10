@@ -146,8 +146,9 @@
     "restartAdapters": [],
     "mode": "daemon",
     "type": "general",
-    "materialize": true,
-    "materializeTab": true,
+    "adminUI": {
+      "config": "json"
+    },
     "dependencies": [
       {
         "js-controller": ">=6.0.11"
@@ -175,7 +176,8 @@
     "sync_sensors": 3,
     "sync_transmitters": 1,
     "sync_scenes": 5,
-    "password": ""
+    "password": "",
+    "isBridge": false
   },
   "objects": [],
   "instanceObjects": [

@@ -1,0 +1,108 @@
+{
+    "i18n": true,
+    "type": "panel",
+    "items": {
+        "_header": {
+            "type": "header",
+            "text": "HomePilot station",
+            "size": 3,
+            "newLine": true
+        },
+        "homepilotip": {
+            "type": "text",
+            "label": "IP address or hostname",
+            "help": "if left empty 'homepilot.local' will be used",
+            "newLine": true,
+            "xs": 12,
+            "sm": 12,
+            "md": 6,
+            "lg": 4,
+            "xl": 4
+        },
+        "homepilotport": {
+            "type": "number",
+            "label": "Port",
+            "help": "normally no port setting is required",
+            "min": 1,
+            "max": 65535,
+            "xs": 12,
+            "sm": 6,
+            "md": 3,
+            "lg": 2,
+            "xl": 2
+        },
+        "password": {
+            "type": "password",
+            "label": "Password",
+            "help": "only required if a password is set on the HomePilot",
+            "visible": true,
+            "xs": 12,
+            "sm": 6,
+            "md": 3,
+            "lg": 3,
+            "xl": 3
+        },
+        "isBridge": {
+            "type": "checkbox",
+            "label": "Device is Bridge",
+            "help": "activate for a Start2Smart Bridge (scenes and additional device attributes are not read)",
+            "newLine": true,
+            "xs": 12,
+            "sm": 12,
+            "md": 6,
+            "lg": 4,
+            "xl": 4
+        },
+        "_syncHeader": {
+            "type": "header",
+            "text": "Synchronization intervals",
+            "size": 4,
+            "newLine": true
+        },
+        "sync_actuators": {
+            "type": "number",
+            "label": "Actuators",
+            "help": "seconds (default: 4, 0 = deactivated)",
+            "min": 0,
+            "newLine": true,
+            "xs": 12,
+            "sm": 6,
+            "md": 3,
+            "lg": 2,
+            "xl": 2
+        },
+        "sync_sensors": {
+            "type": "number",
+            "label": "Sensors",
+            "help": "seconds (default: 3, 0 = deactivated)",
+            "min": 0,
+            "xs": 12,
+            "sm": 6,
+            "md": 3,
+            "lg": 2,
+            "xl": 2
+        },
+        "sync_transmitters": {
+            "type": "number",
+            "label": "Transmitters",
+            "help": "seconds (default: 1, 0 = deactivated)",
+            "min": 0,
+            "xs": 12,
+            "sm": 6,
+            "md": 3,
+            "lg": 2,
+            "xl": 2
+        },
+        "sync_scenes": {
+            "type": "number",
+            "label": "Scenes",
+            "help": "seconds (default: 5, 0 = deactivated)",
+            "min": 0,
+            "xs": 12,
+            "sm": 6,
+            "md": 3,
+            "lg": 2,
+            "xl": 2
+        }
+    }
+}

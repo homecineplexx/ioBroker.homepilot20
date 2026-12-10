@@ -1,0 +1,20 @@
+{
+    "HomePilot station": "HomePilot-station",
+    "IP address or hostname": "IP-adres of hostnaam",
+    "if left empty 'homepilot.local' will be used": "indien leeg wordt 'homepilot.local' gebruikt",
+    "Port": "Poort",
+    "normally no port setting is required": "normaal gesproken is geen poortinstelling nodig",
+    "Password": "Wachtwoord",
+    "only required if a password is set on the HomePilot": "alleen nodig als er een wachtwoord op de HomePilot is ingesteld",
+    "Device is Bridge": "Apparaat is een bridge",
+    "activate for a Start2Smart Bridge (scenes and additional device attributes are not read)": "activeren voor een Start2Smart Bridge (scènes en extra apparaatattributen worden niet gelezen)",
+    "Synchronization intervals": "Synchronisatie-intervallen",
+    "Actuators": "Actuatoren",
+    "Sensors": "Sensoren",
+    "Transmitters": "Zenders",
+    "Scenes": "Scènes",
+    "seconds (default: 4, 0 = deactivated)": "seconden (standaard: 4, 0 = uitgeschakeld)",
+    "seconds (default: 3, 0 = deactivated)": "seconden (standaard: 3, 0 = uitgeschakeld)",
+    "seconds (default: 1, 0 = deactivated)": "seconden (standaard: 1, 0 = uitgeschakeld)",
+    "seconds (default: 5, 0 = deactivated)": "seconden (standaard: 5, 0 = uitgeschakeld)"
+}
