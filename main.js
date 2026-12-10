@@ -1204,6 +1204,10 @@ function calculatePath(result, type) {
         case '35140462':
             deviceType = 'DuoFern-UniversalDimmer-9476';
             deviceRole = 'level.dimmer';
+
+            if (type == 'Actuator' && !isBridge) {
+                additionalDeviceSettings.push(deviceId);
+            }
             break;
 
         case '32002119':
@@ -3913,6 +3917,7 @@ async function doAdditional(toDoList, type) {
 
                                     case '35000662': /*DuoFern-Rohrmotor-Aktor*/
                                     case '27601565' /*DuoFern-Rohrmotor*/:
+                                    case '35140462' /*DuoFern-UniversalDimmer-9476*/:
                                         searchElement = elementJSON.capabilities.filter(
                                             x => x.name === 'AUTO_MODE_CFG',
                                         );

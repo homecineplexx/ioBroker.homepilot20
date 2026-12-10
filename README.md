@@ -21,6 +21,10 @@ If you like my work, please consider a personal donation
 
 
 ## Changelog
+### **WORK IN PROGRESS**
+* (homecineplexx)  added additional attributes (automatic, time, sun, dawn, dusk) for device 35140462 DuoFern UniversalDimmer (#57, #82)
+* (homecineplexx)  less state writes: json states only on change, overall sync time only when something was polled (#80)
+
 ### 0.0.79 (2026-12-10)
 * (homecineplexx)  all requests send a User-Agent header, empty Cookie header is no longer sent (#92)
 * (homecineplexx)  new admin configuration page (jsonConfig) instead of the old materialize page
