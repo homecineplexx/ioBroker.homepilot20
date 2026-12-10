@@ -1,4 +1,15 @@
 # Older changes
+## 0.0.76      (09.12.2026)
+* (homecineplexx)  Adapter requires node.js >= 22.19.0 now
+* (homecineplexx)  replaced deprecated request and crypto-js by Node.js fetch and node:crypto
+* (homecineplexx)  password is now stored encrypted - an existing password is migrated automatically on first start (otherwise please enter it again in the instance settings)
+* (homecineplexx)  new states info.connection, info.lastSuccessfulPoll and info.failedRequests, station.UNREACH now reflects all requests
+* (homecineplexx)  automatic re-login when the HomePilot session expires or the first login failed
+* (homecineplexx)  station.Sync_*_Time / Overall_Sync_Time are now numbers in ms (were text before)
+* (homecineplexx)  validation of host, port and polling intervals
+* (homecineplexx)  added additional attributes (automatic, time, sun, dawn, dusk, wind, rain) for device 27601565 DuoFern Rohrmotor
+* (homecineplexx)  added new device 99999975 Philips Hue RGB Lightbar
+
 ## 0.0.75      (24.11.2026)
 * (homecineplexx)  added new device 10502001 HomePilot Zeitschaltuhr premium smart
 

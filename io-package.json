@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "homepilot20",
-    "version": "0.0.80",
+    "version": "0.0.81",
     "news": {
+      "0.0.81": {
+        "en": "setting \"homepilotport\" renamed to \"port\" (ioBroker requirement), an existing value is migrated automatically\nREADME in English, type iot-systems",
+        "de": "Einstellung „homepilotport“ in „port“ umbenannt (ioBroker-Vorgabe), ein vorhandener Wert wird automatisch übernommen\nREADME auf Englisch, Typ iot-systems",
+        "ru": "настройка «homepilotport» переименована в «порт» (требование IOBroker), существующее значение переносится автоматически\nREADME на английском языке, введите iot-системы",
+        "pt": "ao mudar o nome “homepilotport” para “port” (requisito IOBroker), um valor existente é migrado automaticamente\nREADME em inglês, digite iot-systems",
+        "nl": "als u „homepilotport” instelt, hernoemd naar „port” (vereiste voor IOBroker), wordt een bestaande waarde automatisch gemigreerd\nREADME in het Engels, typ iot-systems",
+        "fr": "réglage « homepilotport » renommé en « port » (exigence d'IObroker), une valeur existante est migrée automatiquement\nREADME en anglais, type iot-systems",
+        "it": "cambiando «homepilotport» in «port» (requisito IOBroker), un valore esistente viene migrato automaticamente\nREADME in inglese, tipo IoT",
+        "es": "cambiar «homepilotport» por «port» (requisito de ioBroker), un valor existente se migra automáticamente\nREADME en inglés, escriba iot-systems",
+        "pl": "ustawienie nazwy „homepilotport” na „port” (wymaganie ioBroker), istniejąca wartość jest migrowana automatycznie\nREADME w języku angielskim, typ iot-systems",
+        "uk": "установка «homepilotport» перейменована на «порт» (вимога IObroker), існуюче значення переноситься автоматично\nREADME англійською мовою, тип iot-systems",
+        "zh-cn": "将 “homepilotport” 重命名为 “端口”（IOBroker 要求），现有值将自动迁移\n英文自述文件，输入 iot-systems"
+      },
       "0.0.80": {
         "en": "added additional attributes (automatic, time, sun, dawn, dusk) for device 35140462 DuoFern UniversalDimmer (#57, #82)\nless state writes: json states only on change, overall sync time only when something was polled (#80)",
         "de": "zusätzliche Attribute (Automatik, Zeit, Sonne, Morgen- und Abenddämmerung) für Gerät 35140462 DuoFern UniversalDimmer (#57, #82)\nweniger Schreibvorgänge: JSON-Datenpunkte nur bei Änderung, Gesamt-Sync-Zeit nur wenn abgefragt wurde (#80)",
@@ -80,19 +93,6 @@
         "pl": "dostosuj metodę żądania logowania po zmianie API przez Rademachera",
         "uk": "адаптовано метод запиту входу після зміни API Rademacher",
         "zh-cn": "在 Rademacher 更改 API 后，调整登录请求方法"
-      },
-      "0.0.73": {
-        "en": "adapt request method after Rademacher changed API",
-        "de": "Anpassung der Anfragemethode nach Rademachers API-Änderung",
-        "ru": "адаптировать метод запроса после изменения API Rademacher",
-        "pt": "адаптировать метод запроса после изменения API Rademacher",
-        "nl": "De aanvraagmethode aanpassen nadat Rademacher de API heeft gewijzigd.",
-        "fr": "Adaptation de la méthode de requête après la modification de l'API par Rademacher",
-        "it": "Adattare il metodo di richiesta dopo che Rademacher ha modificato l'API.",
-        "es": "Adaptar el método de solicitud después de que Rademacher cambiara la API",
-        "pl": "metoda żądania adaptacji po zmianie API przez Rademachera",
-        "uk": "адаптовано метод запиту після зміни API Rademacher",
-        "zh-cn": "在 Rademacher 更改 API 后，调整请求方法"
       }
     },
     "titleLang": {
