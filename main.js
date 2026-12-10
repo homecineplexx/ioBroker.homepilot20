@@ -429,7 +429,7 @@ async function controlHomepilot(id, input) {
 
 function readSettings() {
     //check if IP is entered in settings
-    ip = configHelpers.buildHost(adapter.config.homepilotip, adapter.config.homepilotport);
+    ip = configHelpers.buildHost(adapter.config.homepilotip, adapter.config.port);
     if (!adapter.config.homepilotip || String(adapter.config.homepilotip).trim() === '') {
         adapter.log.warn('No HomePilot address configured; using homepilot.local');
     }
@@ -514,6 +514,10 @@ function updateConnectionStatus(source, unreach) {
 }
 
 async function main() {
+    if (await migratePortSetting()) {
+        return; // adapter restarts with the migrated setting
+    }
+
     //adapter.subscribeStates('*');
     adapter.subscribeStates('*Position');
     adapter.subscribeStates('*Position_inverted');
@@ -655,6 +659,33 @@ async function authenticate() {
  * value once and, if it works, store it encrypted. Changing the instance object
  * restarts the adapter.
  */
+/**
+ * Up to version 0.0.80 the port setting was called "homepilotport". ioBroker
+ * requires the name "port", so an existing value is moved once. Changing the
+ * instance object restarts the adapter.
+ *
+ * @returns {Promise<boolean>} true if the setting was migrated (adapter restarts)
+ */
+async function migratePortSetting() {
+    const obj = await adapter.getForeignObjectAsync(`system.adapter.${adapter.namespace}`);
+    if (!obj || !obj.native || !Object.prototype.hasOwnProperty.call(obj.native, 'homepilotport')) {
+        return false;
+    }
+
+    const oldPort = obj.native.homepilotport;
+    delete obj.native.homepilotport;
+    const hasOldPort = oldPort !== undefined && oldPort !== null && String(oldPort).trim() !== '';
+    const hasNewPort =
+        obj.native.port !== undefined && obj.native.port !== null && String(obj.native.port).trim() !== '';
+    if (hasOldPort && !hasNewPort) {
+        obj.native.port = oldPort;
+    }
+
+    adapter.log.info('Migrating setting "homepilotport" to "port", adapter will restart.');
+    await adapter.setForeignObjectAsync(obj._id, obj);
+    return true;
+}
+
 async function migratePlainTextPassword() {
     const obj = await adapter.getForeignObjectAsync(`system.adapter.${adapter.namespace}`);
     const raw = obj && obj.native ? obj.native.password : undefined;

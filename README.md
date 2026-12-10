@@ -58,6 +58,10 @@ If you like my work, please consider a personal donation
 
 
 ## Changelog
+### **WORK IN PROGRESS**
+* (homecineplexx)  setting "homepilotport" renamed to "port" (ioBroker requirement), an existing value is migrated automatically
+* (homecineplexx)  README in English, type iot-systems
+
 ### 0.0.80 (2026-12-10)
 * (homecineplexx)  added additional attributes (automatic, time, sun, dawn, dusk) for device 35140462 DuoFern UniversalDimmer (#57, #82)
 * (homecineplexx)  less state writes: json states only on change, overall sync time only when something was polled (#80)

@@ -19,7 +19,7 @@
             "lg": 4,
             "xl": 4
         },
-        "homepilotport": {
+        "port": {
             "type": "number",
             "label": "Port",
             "help": "normally no port setting is required",
