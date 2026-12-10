@@ -21,6 +21,9 @@ If you like my work, please consider a personal donation
 
 
 ## Changelog
+### **WORK IN PROGRESS**
+* (homecineplexx)  all requests send a User-Agent header, empty Cookie header is no longer sent (#92)
+
 ### 0.0.78 (2026-12-10)
 * (homecineplexx)  js-controller >= 6.0.11 and admin >= 7.6.20 required now
 * (homecineplexx)  updated dependencies and fixed repository checker findings
