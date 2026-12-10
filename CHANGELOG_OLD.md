@@ -1,4 +1,7 @@
 # Older changes
+## 0.0.75      (24.11.2026)
+* (homecineplexx)  added new device 10502001 HomePilot Zeitschaltuhr premium smart
+
 ## 0.0.74      (02.04.2026)
 * (homecineplexx)  adapt Login Request method after Rademacher changed API
 

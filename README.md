@@ -21,7 +21,7 @@ If you like my work, please consider a personal donation
 
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 0.0.80 (2026-12-10)
 * (homecineplexx)  added additional attributes (automatic, time, sun, dawn, dusk) for device 35140462 DuoFern UniversalDimmer (#57, #82)
 * (homecineplexx)  less state writes: json states only on change, overall sync time only when something was polled (#80)
 
@@ -51,9 +51,6 @@ If you like my work, please consider a personal donation
 * (homecineplexx)  validation of host, port and polling intervals
 * (homecineplexx)  added additional attributes (automatic, time, sun, dawn, dusk, wind, rain) for device 27601565 DuoFern Rohrmotor
 * (homecineplexx)  added new device 99999975 Philips Hue RGB Lightbar
-
-### 0.0.75      (24.11.2026)
-* (homecineplexx)  added new device 10502001 HomePilot Zeitschaltuhr premium smart
 
 Older changes can be found in [CHANGELOG_OLD.md](CHANGELOG_OLD.md)
 

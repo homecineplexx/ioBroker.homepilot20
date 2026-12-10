@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "homepilot20",
-    "version": "0.0.79",
+    "version": "0.0.80",
     "news": {
+      "0.0.80": {
+        "en": "added additional attributes (automatic, time, sun, dawn, dusk) for device 35140462 DuoFern UniversalDimmer (#57, #82)\nless state writes: json states only on change, overall sync time only when something was polled (#80)",
+        "de": "zusätzliche Attribute (Automatik, Zeit, Sonne, Morgen- und Abenddämmerung) für Gerät 35140462 DuoFern UniversalDimmer (#57, #82)\nweniger Schreibvorgänge: JSON-Datenpunkte nur bei Änderung, Gesamt-Sync-Zeit nur wenn abgefragt wurde (#80)",
+        "ru": "добавлены дополнительные атрибуты (автоматический режим, время, солнце, рассвет, закат) для устройства 35140462 DuoFern UniversalDimmer (#57, #82)\nменьше записей состояния: json заявляет только при изменении, общее время синхронизации — только при опросе (#80)",
+        "pt": "adicionou mais atributos (automático, hora, sol, amanhecer) para o dispositivo 35140462 DuoFern UniversalDimmer (#57, #82)\nless state writes: json só muda, sincroniza somente quando algo é pesquisado (#80)",
+        "nl": "extra kenmerken toegevoegd (automatisch, tijd, zon, dageraad, schemering) voor apparaat 35140462 DuoFern UniversalDimmer (#57, #82)\nless state schrijft: json geeft alleen aan bij verandering, de totale synchronisatietijd alleen als er iets werd ondervraagd (#80)",
+        "fr": "ajout d'attributs (automatique, heure, soleil, aube, crépuscule) pour l'appareil 35140462 DuoFern UniversalDimmer (#57, #82)\nless state writes : json states uniquement en cas de modification, temps de synchronisation global uniquement en cas de sondage (#80)",
+        "it": "aggiunti altri attributi (automatico, ora, sole, tramonto) per il dispositivo 35140462 DuoFern UniversalDimmer (#57, #82)\nless state writes: json solo su change, tempo di sincronizzazione totale solo se c'è un polling (#80)",
+        "es": "añadió más atributos (automático, hora, sol, amanecer, anochecer) para el dispositivo 35140462 DuoFern UniversalDimmer (#57, #82)\nmenos estado escribe: json solo indica el cambio, el tiempo total de sincronización solo cuando se sondea algo (#80)",
+        "pl": "dodano dodatkowe atrybuty (automatyczny, czas, słońce, świt, zmierzch) dla urządzenia 35140462 DuoFern UniversalDimmer (#57, #82)\nless state pisze: json stanów tylko przy zmianie, ogólny czas synchronizacji tylko wtedy, gdy coś zostało ankietowane (#80)",
+        "uk": "додані додаткові атрибути (автоматичний, час, сонце, світанок, сутінки) для пристрою 35140462 DuoFern UniversalDimmer (#57, #82)\nless state пише: json вказує лише на зміну, загальний час синхронізації лише тоді, коли щось було опитано (#80)",
+        "zh-cn": "为设备 35140462 duoFern UniversalDimmer (#57, #82) 添加了其他属性（自动、时间、太阳、黎明、黄昏）\n更少的状态写入：json 仅在更改时才有状态，总同步时间仅在轮询内容时使用 (#80)"
+      },
       "0.0.79": {
         "en": "all requests send a User-Agent header, empty Cookie header is no longer sent (#92)\nnew admin configuration page (jsonConfig) instead of the old materialize page\nadded new device 16901001 HomePilot Garagentorantrieb premium smart (#97)\nadded new device 10771001 HomePilot Wettersensor smart (#81)",
         "de": "Alle Anfragen senden einen User-Agent-Header, kein leerer Cookie mehr (#92)\nneue Admin-Konfigurationsseite (JsonConfig) statt der alten Materialize Page\nneues Gerät hinzugefügt 16901001 HomePilot Garagentorantrieb Premium Smart (#97)\nNeues Gerät hinzugefügt 10771001 HomePilot Wettersensor smart (#81)",
@@ -80,19 +93,6 @@
         "pl": "metoda żądania adaptacji po zmianie API przez Rademachera",
         "uk": "адаптовано метод запиту після зміни API Rademacher",
         "zh-cn": "在 Rademacher 更改 API 后，调整请求方法"
-      },
-      "0.0.72": {
-        "en": "added new device 14771002 Tür- und Fensterkontakt smart",
-        "de": "Neues Gerät 14771002 Tür- und Fensterkontakt smart hinzugefügt",
-        "ru": "добавлено новое устройство 14771002 Tür- und Fensterkontakt smart",
-        "pt": "adicionado novo dispositivo 14771002 Tür- und Fensterkontakt smart",
-        "nl": "nieuw apparaat toegevoegd 14771002 Tür- und Fensterkontakt smart",
-        "fr": "ajout d'un nouvel appareil 14771002 Tür- und Fensterkontakt smart",
-        "it": "aggiunto nuovo dispositivo 14771002 Tür- und Fensterkontakt smart",
-        "es": "añadido nuevo dispositivo 14771002 Tür- und Fensterkontakt smart",
-        "pl": "dodano nowe urządzenie 14771002 Tür- und Fensterkontakt smart",
-        "uk": "додано новий пристрій 14771002 Tür- und Fensterkontakt smart",
-        "zh-cn": "添加了新设备 14771002 Tür- und Fensterkontakt smart"
       }
     },
     "titleLang": {
