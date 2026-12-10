@@ -1,0 +1,20 @@
+{
+    "Actuators": "执行器",
+    "Device is Bridge": "设备是网桥",
+    "HomePilot station": "HomePilot 基站",
+    "IP address or hostname": "IP 地址或主机名",
+    "Password": "密码",
+    "Port": "端口",
+    "Scenes": "场景",
+    "Sensors": "传感器",
+    "Synchronization intervals": "同步间隔",
+    "Transmitters": "发射器",
+    "activate for a Start2Smart Bridge (scenes and additional device attributes are not read)": "用于 Start2Smart 网桥时启用（不读取场景和设备附加属性）",
+    "if left empty 'homepilot.local' will be used": "留空时使用 'homepilot.local'",
+    "normally no port setting is required": "通常无需设置端口",
+    "only required if a password is set on the HomePilot": "仅当 HomePilot 设置了密码时才需要",
+    "seconds (default: 1, 0 = deactivated)": "秒 (默认: 1, 0 = 停用)",
+    "seconds (default: 3, 0 = deactivated)": "秒 (默认: 3, 0 = 停用)",
+    "seconds (default: 4, 0 = deactivated)": "秒 (默认: 4, 0 = 停用)",
+    "seconds (default: 5, 0 = deactivated)": "秒 (默认: 5, 0 = 停用)"
+}

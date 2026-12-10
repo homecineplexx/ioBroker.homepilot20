@@ -1,0 +1,20 @@
+{
+    "Actuators": "Виконавчі пристрої",
+    "Device is Bridge": "Пристрій є мостом",
+    "HomePilot station": "Станція HomePilot",
+    "IP address or hostname": "IP-адреса або ім'я хоста",
+    "Password": "Пароль",
+    "Port": "Порт",
+    "Scenes": "Сцени",
+    "Sensors": "Датчики",
+    "Synchronization intervals": "Інтервали синхронізації",
+    "Transmitters": "Передавачі",
+    "activate for a Start2Smart Bridge (scenes and additional device attributes are not read)": "увімкнути для Start2Smart Bridge (сцени та додаткові атрибути пристроїв не зчитуються)",
+    "if left empty 'homepilot.local' will be used": "якщо порожньо, використовується 'homepilot.local'",
+    "normally no port setting is required": "зазвичай налаштування порту не потрібне",
+    "only required if a password is set on the HomePilot": "потрібен, лише якщо на HomePilot встановлено пароль",
+    "seconds (default: 1, 0 = deactivated)": "секунди (за замовчуванням: 1, 0 = вимкнено)",
+    "seconds (default: 3, 0 = deactivated)": "секунди (за замовчуванням: 3, 0 = вимкнено)",
+    "seconds (default: 4, 0 = deactivated)": "секунди (за замовчуванням: 4, 0 = вимкнено)",
+    "seconds (default: 5, 0 = deactivated)": "секунди (за замовчуванням: 5, 0 = вимкнено)"
+}

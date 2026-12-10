@@ -1,0 +1,20 @@
+{
+    "Actuators": "Aktoren",
+    "Device is Bridge": "Gerät ist eine Bridge",
+    "HomePilot station": "HomePilot-Station",
+    "IP address or hostname": "IP-Adresse oder Hostname",
+    "Password": "Passwort",
+    "Port": "Port",
+    "Scenes": "Szenen",
+    "Sensors": "Sensoren",
+    "Synchronization intervals": "Synchronisierungsintervalle",
+    "Transmitters": "Sender",
+    "activate for a Start2Smart Bridge (scenes and additional device attributes are not read)": "für eine Start2Smart Bridge aktivieren (Szenen und Zusatz-Attribute der Geräte werden nicht gelesen)",
+    "if left empty 'homepilot.local' will be used": "wenn leer, wird 'homepilot.local' verwendet",
+    "normally no port setting is required": "normalerweise ist keine Port-Einstellung nötig",
+    "only required if a password is set on the HomePilot": "nur nötig, wenn auf dem HomePilot ein Passwort gesetzt ist",
+    "seconds (default: 1, 0 = deactivated)": "Sekunden (Standard: 1, 0 = deaktiviert)",
+    "seconds (default: 3, 0 = deactivated)": "Sekunden (Standard: 3, 0 = deaktiviert)",
+    "seconds (default: 4, 0 = deactivated)": "Sekunden (Standard: 4, 0 = deaktiviert)",
+    "seconds (default: 5, 0 = deactivated)": "Sekunden (Standard: 5, 0 = deaktiviert)"
+}
